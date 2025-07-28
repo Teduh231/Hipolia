@@ -120,8 +120,8 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
               <Button
                 size="lg"
-                variant="default"
-                className="w-full sm:w-auto"
+                variant="outline"
+                className="w-full sm:w-auto bg-white/20 border-white/30 backdrop-blur-sm text-white hover:bg-white/30 hover:text-white"
               >
                 <Link href="https://api.whatsapp.com/send?phone=6282117906794">Apply for jobs</Link>
               </Button>
@@ -292,7 +292,7 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {workflowSteps.map(step => (
-                <Card key={step.number} className="bg-card/80 backdrop-blur-sm border-white/20 text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                <Card key={step.number} className="bg-card/80 text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                   <CardHeader>
                     <div className="mx-auto flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full border-2 border-primary text-primary font-bold text-2xl mb-4">
                       {step.number}
