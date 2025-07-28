@@ -16,16 +16,48 @@ import {
   NavigationMenuItem,
   NavigationMenuLink,
 } from '@/components/ui/navigation-menu';
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 
 export function Header() {
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
-    <header className="sticky top-0 z-50 w-full bg-primary text-primary-foreground">
+    <header
+      className={cn(
+        'fixed top-0 z-50 w-full transition-colors duration-300',
+        isScrolled
+          ? 'bg-primary text-primary-foreground'
+          : 'bg-transparent text-foreground'
+      )}
+    >
       <div className="container flex h-16 items-center">
-        <Link href="/" className="mr-8 flex items-center space-x-2">
-          <Mountain className="h-6 w-6 text-primary-foreground" />
-          <span className="font-bold font-headline text-lg">Hitopia</span>
+        <Link
+          href="/"
+          className="mr-8 flex items-center space-x-2"
+        >
+          <Mountain
+            className={cn(
+              'h-6 w-6',
+              isScrolled ? 'text-primary-foreground' : 'text-primary'
+            )}
+          />
+          <span
+            className={cn(
+              'font-bold font-headline text-lg',
+              isScrolled ? 'text-primary-foreground' : 'text-primary'
+            )}
+          >
+            Hitopia
+          </span>
         </Link>
 
         <div className="hidden md:flex flex-1 items-center justify-start">
@@ -33,22 +65,54 @@ export function Header() {
             <NavigationMenuList className="space-x-4">
               <NavigationMenuItem>
                 <Link href="/" passHref>
-                  <NavigationMenuLink>Home</NavigationMenuLink>
+                  <NavigationMenuLink
+                    className={cn(
+                      isScrolled
+                        ? 'text-primary-foreground'
+                        : 'text-foreground'
+                    )}
+                  >
+                    Home
+                  </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
-               <NavigationMenuItem>
+              <NavigationMenuItem>
                 <Link href="/#about" passHref>
-                  <NavigationMenuLink>About</NavigationMenuLink>
+                  <NavigationMenuLink
+                    className={cn(
+                      isScrolled
+                        ? 'text-primary-foreground'
+                        : 'text-foreground'
+                    )}
+                  >
+                    About
+                  </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
-               <NavigationMenuItem>
+              <NavigationMenuItem>
                 <Link href="/#portfolio" passHref>
-                  <NavigationMenuLink>Portfolio</NavigationMenuLink>
+                  <NavigationMenuLink
+                    className={cn(
+                      isScrolled
+                        ? 'text-primary-foreground'
+                        : 'text-foreground'
+                    )}
+                  >
+                    Portfolio
+                  </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/#services" passHref>
-                  <NavigationMenuLink>Services</NavigationMenuLink>
+                  <NavigationMenuLink
+                    className={cn(
+                      isScrolled
+                        ? 'text-primary-foreground'
+                        : 'text-foreground'
+                    )}
+                  >
+                    Services
+                  </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
             </NavigationMenuList>
@@ -57,7 +121,10 @@ export function Header() {
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
           <div className="hidden md:flex">
-             <Button asChild variant="secondary">
+            <Button
+              asChild
+              variant={isScrolled ? 'secondary' : 'default'}
+            >
               <Link href="#">Contact Us</Link>
             </Button>
           </div>
@@ -79,10 +146,10 @@ export function Header() {
                 <SheetClose asChild>
                   <Link href="/">Home</Link>
                 </SheetClose>
-                 <SheetClose asChild>
+                <SheetClose asChild>
                   <Link href="/#about">About</Link>
                 </SheetClose>
-                 <SheetClose asChild>
+                <SheetClose asChild>
                   <Link href="/#portfolio">Portfolio</Link>
                 </SheetClose>
                 <SheetClose asChild>
