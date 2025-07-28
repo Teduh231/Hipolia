@@ -16,29 +16,9 @@ import { cn } from '@/lib/utils';
 import Image from 'next/image';
 
 export function Header() {
-  const [isScrolled, setIsScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      const offset = window.scrollY;
-      if (offset > 20) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
   return (
     <header
-      className={cn(
-        'fixed top-0 z-50 w-full transition-colors duration-300',
-        isScrolled ? 'bg-background/80 backdrop-blur-sm' : 'bg-transparent'
-      )}
+      className={'absolute top-0 z-50 w-full bg-transparent'}
     >
       <div className="container flex h-16 items-center justify-between">
         <Link
@@ -53,10 +33,7 @@ export function Header() {
             className="h-8 w-8"
           />
           <span
-            className={cn(
-              'font-bold font-headline text-lg',
-              isScrolled ? 'text-primary' : 'text-white'
-            )}
+            className={'font-bold font-headline text-lg text-white'}
           >
             Hitopia
           </span>
@@ -64,11 +41,9 @@ export function Header() {
 
         <Button
           asChild
-          variant={isScrolled ? 'default' : 'outline'}
+          variant={'outline'}
           className={
-            !isScrolled
-              ? 'border-white text-white hover:bg-white hover:text-primary'
-              : ''
+            'border-white text-white hover:bg-white hover:text-primary'
           }
         >
           <Link href="#">Contact Us</Link>
