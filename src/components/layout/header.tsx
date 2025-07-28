@@ -57,6 +57,11 @@ export function Header() {
                   <NavigationMenuLink>About</NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
+               <NavigationMenuItem>
+                <Link href="/#portfolio" passHref>
+                  <NavigationMenuLink>Portfolio</NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/#services" passHref>
                   <NavigationMenuLink>Services</NavigationMenuLink>
@@ -92,6 +97,9 @@ export function Header() {
                 </SheetClose>
                  <SheetClose asChild>
                   <Link href="/#about">About</Link>
+                </SheetClose>
+                 <SheetClose asChild>
+                  <Link href="/#portfolio">Portfolio</Link>
                 </SheetClose>
                 <SheetClose asChild>
                   <Link href="/#services">Services</Link>

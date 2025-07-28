@@ -3,7 +3,7 @@ import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Info, Wifi, Clock, Briefcase, Settings2 } from 'lucide-react';
+import { Info, Wifi, Clock, Briefcase, Settings2, Star, FolderKanban } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const services = [
@@ -33,7 +33,7 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-1 flex flex-col">
+      <main className="flex-1 flex-col">
         <section
           id="home"
           className="relative -mt-16 flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(100vh_+_4rem)]"
@@ -107,6 +107,29 @@ export default function Home() {
                   your success. Let us help you navigate the ever-evolving world
                   of IT staffing with confidence and agility.
                 </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="portfolio" className="bg-background py-16 md:py-24">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+               <div className="flex items-center justify-center gap-2 mb-4">
+                <FolderKanban className="w-6 h-6 text-primary" />
+                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
+                  Portfolios
+                </p>
+              </div>
+              <h2 className="text-4xl md:text-5xl font-bold font-headline mb-6">
+                Our Satisfied Clients
+              </h2>
+              <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12">
+                In today's dynamic business landscape, success requires more than just hard work and ideas. That's why we partner with our clients, offering a holistic set of capabilities and extensive experience in advanced technologies.
+              </p>
+              <div className="flex justify-center items-center gap-x-16 gap-y-8 flex-wrap">
+                <Image src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/s-quantum-engine-logo_ucxroo.png" alt="S-Quantum Engine Logo" width={300} height={100} className="object-contain" />
+                <Image src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/agit-logo_kffp2o.png" alt="Agit Logo" width={200} height={100} className="object-contain" />
               </div>
             </div>
           </div>
