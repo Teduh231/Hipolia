@@ -10,13 +10,7 @@ import {
   SheetTrigger,
   SheetClose,
 } from '@/components/ui/sheet';
-import {
-  NavigationMenu,
-  NavigationMenuList,
-  NavigationMenuItem,
-  NavigationMenuLink,
-  navigationMenuTriggerStyle,
-} from '@/components/ui/navigation-menu';
+
 import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 import Image from 'next/image';
@@ -63,58 +57,6 @@ export function Header() {
         </Link>
 
         <div className="hidden md:flex flex-1 items-center justify-start">
-          <NavigationMenu>
-            <NavigationMenuList className="space-x-4">
-              <NavigationMenuItem>
-                <Link href="/" legacyBehavior passHref>
-                  <NavigationMenuLink
-                    className={cn(
-                      navigationMenuTriggerStyle(),
-                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
-                    )}
-                  >
-                    Home
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <Link href="/#about" legacyBehavior passHref>
-                  <NavigationMenuLink
-                    className={cn(
-                      navigationMenuTriggerStyle(),
-                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
-                    )}
-                  >
-                    About
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <Link href="/#portfolio" legacyBehavior passHref>
-                  <NavigationMenuLink
-                    className={cn(
-                      navigationMenuTriggerStyle(),
-                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
-                    )}
-                  >
-                    Portfolio
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <Link href="/#services" legacyBehavior passHref>
-                  <NavigationMenuLink
-                    className={cn(
-                      navigationMenuTriggerStyle(),
-                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
-                    )}
-                  >
-                    Services
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-            </NavigationMenuList>
-          </NavigationMenu>
         </div>
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
@@ -144,18 +86,6 @@ export function Header() {
                     Hitopia
                   </span>
                 </Link>
-                <SheetClose asChild>
-                  <Link href="/">Home</Link>
-                </SheetClose>
-                <SheetClose asChild>
-                  <Link href="/#about">About</Link>
-                </SheetClose>
-                <SheetClose asChild>
-                  <Link href="/#portfolio">Portfolio</Link>
-                </SheetClose>
-                <SheetClose asChild>
-                  <Link href="/#services">Services</Link>
-                </SheetClose>
                 <SheetClose asChild>
                   <Button asChild className="mt-4">
                     <Link href="#">Contact Us</Link>
