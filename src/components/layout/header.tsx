@@ -12,31 +12,23 @@ export function Header() {
           <span className="font-bold font-headline text-lg">Hitopia</span>
         </Link>
         <nav className="hidden flex-1 items-center space-x-4 text-sm font-medium md:flex">
-          <Link
-            href="/"
-            className="text-foreground/70 transition-colors hover:text-foreground"
-          >
-            Destinations
-          </Link>
-          <Link
-            href="/guides"
-            className="text-foreground/70 transition-colors hover:text-foreground"
-          >
-            Travel Guides
-          </Link>
+           <Link
+              href="/guides"
+              className="text-muted-foreground transition-colors hover:text-primary"
+            >
+              Travel Guides
+            </Link>
+            <Link
+              href="/profile"
+              className="text-muted-foreground transition-colors hover:text-primary"
+            >
+              Profile
+            </Link>
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-2">
-          <Button
-            variant="ghost"
-            size="icon"
-            className="hidden md:inline-flex"
-            asChild
-          >
-            <Link href="/profile">
-              <User className="h-5 w-5" />
-              <span className="sr-only">Profile</span>
-            </Link>
-          </Button>
+           <Button asChild>
+              <Link href="#">Contact Us</Link>
+            </Button>
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
@@ -68,6 +60,9 @@ export function Header() {
                 >
                   Profile
                 </Link>
+                 <Button asChild className="mt-4">
+                  <Link href="#">Contact Us</Link>
+                </Button>
               </div>
             </SheetContent>
           </Sheet>
