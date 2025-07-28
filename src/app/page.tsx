@@ -36,7 +36,7 @@ export default function Home() {
       <main className="flex-1 flex flex-col">
         <section
           id="home"
-          className="relative -mt-16 flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(100vh-4rem)]"
+          className="relative -mt-16 flex-grow flex items-center justify-center container mx-auto px-4 min-h-screen"
         >
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753688968/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
