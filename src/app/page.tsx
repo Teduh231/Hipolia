@@ -7,16 +7,16 @@ export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-1 flex flex-col">
-        <section className="relative flex-grow flex items-center container mx-auto px-4">
+      <main className="flex-1 flex flex-col -mt-16">
+        <section className="relative flex-grow flex items-center justify-center container mx-auto px-4">
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753688968/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
             alt="Office background"
             fill
             className="object-cover z-0 opacity-20"
           />
-          <div className="w-full z-10">
-            <div className="max-w-4xl">
+          <div className="w-full z-10 text-center">
+            <div className="max-w-4xl mx-auto">
               <h1 className="text-5xl md:text-7xl font-bold font-headline mb-6">
                 <span className="text-foreground">Empowering</span>
                 <br />
@@ -24,11 +24,11 @@ export default function Home() {
                 <br />
                 <span className="text-primary">With Top Talent</span>
               </h1>
-              <p className="text-lg md:text-xl text-foreground max-w-2xl mb-8">
+              <p className="text-lg md:text-xl text-foreground max-w-2xl mx-auto mb-8">
                 We're dedicated to empowering your business with the best talent
                 in the industry
               </p>
-              <div className="flex flex-wrap gap-4 mb-16">
+              <div className="flex flex-wrap justify-center gap-4 mb-16">
                 <Button
                   size="lg"
                   className="bg-accent hover:bg-accent/90 text-accent-foreground"
@@ -42,9 +42,6 @@ export default function Home() {
                 >
                   <Link href="#">Looking for candidates</Link>
                 </Button>
-              </div>
-              <div>
-                <p className="text-muted-foreground">Operated By</p>
               </div>
             </div>
           </div>
