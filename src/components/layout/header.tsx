@@ -15,7 +15,6 @@ import {
   NavigationMenuList,
   NavigationMenuItem,
   NavigationMenuLink,
-  navigationMenuTriggerStyle,
 } from '@/components/ui/navigation-menu';
 import React from 'react';
 
@@ -29,6 +28,20 @@ export function Header() {
         </Link>
 
         <div className="hidden md:flex flex-1 items-center justify-center">
+          <NavigationMenu>
+            <NavigationMenuList>
+              <NavigationMenuItem>
+                <Link href="/" passHref>
+                  <NavigationMenuLink>Home</NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
+                <Link href="/#about" passHref>
+                  <NavigationMenuLink>About</NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
+            </NavigationMenuList>
+          </NavigationMenu>
         </div>
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
@@ -52,6 +65,12 @@ export function Header() {
                     Hitopia
                   </span>
                 </Link>
+                <SheetClose asChild>
+                  <Link href="/">Home</Link>
+                </SheetClose>
+                <SheetClose asChild>
+                  <Link href="/#about">About</Link>
+                </SheetClose>
                 <SheetClose asChild>
                   <Button asChild className="mt-4">
                     <Link href="#">Contact Us</Link>
