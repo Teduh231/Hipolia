@@ -142,19 +142,26 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="portfolio" className="bg-background py-16 md:py-24">
-          <div className="container mx-auto px-4">
+        <section id="portfolio" className="relative text-primary-foreground py-16 md:py-24">
+          <Image
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753698746/Gemini_Generated_Image_8c0loy8c0loy8c0l_lkzmh8.png"
+            alt="Portfolio background"
+            fill
+            className="object-cover z-0"
+          />
+          <div className="absolute inset-0 bg-primary/80 z-0"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
                <div className="flex items-center justify-center gap-2 mb-4">
-                <FolderKanban className="w-6 h-6 text-primary" />
-                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
+                <FolderKanban className="w-6 h-6 text-secondary" />
+                <p className="text-sm font-semibold tracking-widest uppercase text-secondary">
                   Portfolios
                 </p>
               </div>
-              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-6">
+              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-6 text-white">
                 Our Satisfied Clients
               </h2>
-              <p className="text-base text-muted-foreground max-w-3xl mx-auto mb-12">
+              <p className="text-base text-primary-foreground/80 max-w-3xl mx-auto mb-12">
                 In today's dynamic business landscape, success requires more than just hard work and ideas. That's why we partner with our clients, offering a holistic set of capabilities and extensive experience in advanced technologies.
               </p>
                 <Carousel
