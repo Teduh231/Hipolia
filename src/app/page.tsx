@@ -130,7 +130,7 @@ export default function Home() {
               </div>
               <div className="relative h-96 rounded-lg overflow-hidden">
                 <Image
-                  src="https://i.imgur.com/sT40s8g.png"
+                  src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753696528/random-_1_nutwxz.png"
                   alt="Team meeting in an office"
                   fill
                   className="object-cover"
