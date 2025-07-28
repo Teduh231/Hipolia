@@ -66,8 +66,7 @@ export default function Home() {
                 </Button>
                 <Button
                   size="lg"
-                  variant="secondary"
-                  className="bg-secondary hover:bg-secondary/80 text-secondary-foreground"
+                  variant="default"
                 >
                   <Link href="#">Looking for candidates</Link>
                 </Button>
