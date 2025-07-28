@@ -4,7 +4,7 @@ import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Info, Wifi, Clock, Briefcase, Settings2, FolderKanban } from 'lucide-react';
+import { Info, Wifi, Clock, Briefcase, Settings2, FolderKanban, Linkedin, Instagram } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   Carousel,
@@ -318,6 +318,52 @@ export default function Home() {
           </div>
         </section>
       </main>
+      <footer className="bg-background border-t">
+        <div className="container mx-auto px-4 py-12">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+            <div className="col-span-1">
+              <Link href="/" className="flex items-center space-x-2">
+                <Image
+                  src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753695972/hitopia-logo-removebg-preview_lewtbb.png"
+                  alt="Hitopia Logo"
+                  width={32}
+                  height={32}
+                  className="h-8 w-8"
+                />
+                <span className="font-bold font-headline text-lg text-primary">
+                  Hitopia
+                </span>
+              </Link>
+            </div>
+            <div>
+              <h3 className="font-bold text-lg mb-4 text-primary">Indonesia</h3>
+              <address className="not-italic text-muted-foreground">
+                <p>Summarecon Bandung</p>
+                <p>Jl. Magna Timur No.106 Bandung 40296</p>
+                <p>business@hitopia.id</p>
+                <p>+62 82117906794</p>
+              </address>
+            </div>
+            <div>
+              <h3 className="font-bold text-lg mb-4 text-primary">Our Services</h3>
+              <ul className="space-y-2">
+                <li><Link href="#" className="text-muted-foreground hover:text-primary">Apply for jobs</Link></li>
+                <li><Link href="#" className="text-muted-foreground hover:text-primary">Looking for candidates</Link></li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-bold text-lg mb-4 text-primary">Follow Us</h3>
+              <ul className="space-y-2">
+                <li><Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary"><Linkedin size={16} /> LinkedIn</Link></li>
+                <li><Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary"><Instagram size={16} /> Instagram</Link></li>
+              </ul>
+            </div>
+          </div>
+          <div className="border-t pt-6 text-center text-sm text-muted-foreground">
+            <p>Copyright © {new Date().getFullYear()} HITOPIA. All Rights Reserved</p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
