@@ -159,7 +159,7 @@ export default function Home() {
               </div>
               <div className="relative h-80 md:h-96 rounded-lg overflow-hidden">
                 <Image
-                  src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753702434/Gemini_Generated_Image_l22d7kl22d7kl22d_1_t9l1er.png"
+                  src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753696528/random-_1_nutwxz.png"
                   alt="Team meeting in an office"
                   fill
                   className="object-cover"
@@ -216,7 +216,7 @@ export default function Home() {
         
         <section id="services" className="relative text-primary-foreground py-16 md:py-24">
           <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753710582/Gemini_Generated_Image_f7y5fcf7y5fcf7y5_1_b3a8xp.png"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753705740/Gemini_Generated_Image_xeb04uxeb04uxeb0_oj9epa.png"
             alt="Services background"
             fill
             className="object-cover z-0"
@@ -273,39 +273,39 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-background/80 z-0 backdrop-blur-sm"></div>
           <div className="container mx-auto px-4 relative z-10">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div className="space-y-6">
-                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
-                  OUR PROCESS
-                </p>
-                <h2 className="text-3xl md:text-5xl font-bold font-headline">
-                  We Follow These Flowless Process!
-                </h2>
-                <p className="text-base text-muted-foreground">
-                  We take great satisfaction in offering outstanding service and
-                  assisting our clients in reaching their objectives. Please
-                  contact our team if you have any inquiries or worries. We
-                  want your interaction with us to be as easy and pleasurable
-                  as possible.
-                </p>
-              </div>
-              <div className="space-y-8">
-                {workflowSteps.map(step => (
-                  <div key={step.number} className="flex items-start gap-4">
-                    <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-full border-2 border-primary text-primary font-bold text-xl">
+            <div className="text-center mb-12">
+              <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-2">
+                OUR PROCESS
+              </p>
+              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-4">
+                We Follow These Flawless Process!
+              </h2>
+              <p className="text-base text-muted-foreground max-w-3xl mx-auto">
+                We take great satisfaction in offering outstanding service and
+                assisting our clients in reaching their objectives. Please
+                contact our team if you have any inquiries or worries. We
+                want your interaction with us to be as easy and pleasurable
+                as possible.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {workflowSteps.map(step => (
+                <Card key={step.number} className="bg-card/80 backdrop-blur-sm border-white/20 text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                  <CardHeader>
+                    <div className="mx-auto flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full border-2 border-primary text-primary font-bold text-2xl mb-4">
                       {step.number}
                     </div>
-                    <div>
-                      <h3 className="text-xl font-bold font-headline">
-                        {step.title}
-                      </h3>
-                      <p className="text-muted-foreground">
-                        {step.description}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
+                    <CardTitle className="text-xl font-bold font-headline">
+                      {step.title}
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-muted-foreground">
+                      {step.description}
+                    </p>
+                  </CardContent>
+                </Card>
+              ))}
             </div>
           </div>
         </section>
@@ -359,3 +359,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
