@@ -22,7 +22,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-transparent">
       <div className="container flex h-16 items-center">
-        <Link href="/" className="mr-6 flex items-center space-x-2">
+        <Link href="/" className="mr-8 flex items-center space-x-2">
           <Mountain className="h-6 w-6 text-primary" />
           <span className="font-bold font-headline text-lg">Hitopia</span>
         </Link>
