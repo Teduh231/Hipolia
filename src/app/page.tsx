@@ -139,8 +139,15 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="about" className="bg-background py-16 md:py-24">
-          <div className="container mx-auto px-4">
+        <section id="about" className="relative text-primary-foreground py-16 md:py-24">
+          <Image
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753709070/Gemini_Generated_Image_tt7wtttt7wtttt7w_nshxsf.png"
+            alt="About Us background"
+            fill
+            className="object-cover z-0"
+          />
+          <div className="absolute inset-0 bg-background/80 z-0"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <div className="flex items-center gap-2">
@@ -148,10 +155,10 @@ export default function Home() {
                     About Us
                   </p>
                 </div>
-                <h2 className="text-3xl md:text-5xl font-bold font-headline">
+                <h2 className="text-3xl md:text-5xl font-bold font-headline text-primary">
                   Premium on-demand staffing agency!
                 </h2>
-                <div className="text-base text-muted-foreground space-y-6">
+                <div className="text-base text-foreground/80 space-y-6">
                   <p>
                     As committed partners, we pioneer innovative technology solutions to drive positive transformation for our clients. We're here to help you revolutionize your IT, amplify your business, and empower your workforce with confidence.
                   </p>
@@ -271,6 +278,7 @@ export default function Home() {
             fill
             className="object-cover z-0"
           />
+          <div className="absolute inset-0 bg-background/80 z-0 backdrop-blur-sm"></div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="text-center mb-12">
               <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-2">
