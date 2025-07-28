@@ -46,7 +46,13 @@ const clients = [
         alt: 'Agit Logo',
         width: 200,
         height: 100,
-    }
+    },
+    {
+      src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753699149/archipelago-image-removebg-preview_feyg2d.png',
+      alt: 'Archipelago Logo',
+      width: 200,
+      height: 100,
+    },
 ]
 
 export default function Home() {
