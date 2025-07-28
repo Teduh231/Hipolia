@@ -19,13 +19,13 @@ export default function Home() {
           <div className="w-full z-10">
             <div className="max-w-4xl">
               <h1 className="text-5xl md:text-7xl font-bold font-headline mb-6">
-                <span className="text-gray-900">Empowering</span>
+                <span className="text-foreground">Empowering</span>
                 <br />
                 <span className="text-primary">Your Business</span>
                 <br />
                 <span className="text-primary">With Top Talent</span>
               </h1>
-              <p className="text-lg md:text-xl text-gray-800 max-w-2xl mb-8">
+              <p className="text-lg md:text-xl text-foreground max-w-2xl mb-8">
                 We're dedicated to empowering your business with the best talent
                 in the industry
               </p>
