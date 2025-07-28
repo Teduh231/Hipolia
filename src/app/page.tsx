@@ -123,14 +123,14 @@ export default function Home() {
                 variant="default"
                 className="w-full sm:w-auto"
               >
-                <Link href="#">Apply for jobs</Link>
+                <Link href="https://api.whatsapp.com/send?phone=6282117906794">Apply for jobs</Link>
               </Button>
               <Button
                 size="lg"
                 variant="outline"
                 className="w-full sm:w-auto bg-transparent border-white text-white hover:bg-white hover:text-primary"
               >
-                <Link href="#">Looking for candidates</Link>
+                <Link href="https://api.whatsapp.com/send?phone=6282117906794">Looking for candidates</Link>
               </Button>
             </div>
           </div>
