@@ -3,8 +3,13 @@ import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Info, Wifi, Clock, Briefcase, Settings2, Star, FolderKanban } from 'lucide-react';
+import { Info, Wifi, Clock, Briefcase, Settings2, FolderKanban } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from '@/components/ui/carousel';
 
 const services = [
   {
@@ -29,6 +34,21 @@ const services = [
   },
 ];
 
+const clients = [
+    {
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/s-quantum-engine-logo_ucxroo.png',
+        alt: 'S-Quantum Engine Logo',
+        width: 300,
+        height: 100,
+    },
+    {
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/agit-logo_kffp2o.png',
+        alt: 'Agit Logo',
+        width: 200,
+        height: 100,
+    }
+]
+
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
@@ -36,7 +56,7 @@ export default function Home() {
       <main className="flex-1 flex-col">
         <section
           id="home"
-          className="relative -mt-16 flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(100vh_+_4rem)]"
+          className="relative flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(80vh)]"
         >
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753694854/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
@@ -127,10 +147,21 @@ export default function Home() {
               <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12">
                 In today's dynamic business landscape, success requires more than just hard work and ideas. That's why we partner with our clients, offering a holistic set of capabilities and extensive experience in advanced technologies.
               </p>
-              <div className="flex justify-center items-center gap-x-16 gap-y-8 flex-wrap">
-                <Image src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/s-quantum-engine-logo_ucxroo.png" alt="S-Quantum Engine Logo" width={300} height={100} className="object-contain" />
-                <Image src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/agit-logo_kffp2o.png" alt="Agit Logo" width={200} height={100} className="object-contain" />
-              </div>
+                <Carousel
+                    opts={{
+                    align: 'start',
+                    loop: true,
+                    }}
+                    className="w-full max-w-xs mx-auto"
+                >
+                    <CarouselContent>
+                    {clients.map((client, index) => (
+                        <CarouselItem key={index} className="flex justify-center">
+                            <Image src={client.src} alt={client.alt} width={client.width} height={client.height} className="object-contain" />
+                        </CarouselItem>
+                    ))}
+                    </CarouselContent>
+                </Carousel>
             </div>
           </div>
         </section>
