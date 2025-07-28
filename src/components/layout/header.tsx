@@ -43,14 +43,14 @@ export function Header() {
           <Button
             asChild
             variant={'ghost'}
-            className="bg-transparent text-white"
+            className="bg-transparent text-white hover:bg-transparent"
           >
             <Link href="/">Home</Link>
           </Button>
           <Button
             asChild
             variant={'ghost'}
-            className="bg-transparent text-white"
+            className="bg-transparent text-white hover:bg-transparent"
           >
             <Link href="/contact">Contact Us</Link>
           </Button>
