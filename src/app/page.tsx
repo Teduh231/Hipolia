@@ -60,7 +60,7 @@ export default function Home() {
               <div className="flex flex-wrap justify-center gap-4 mb-16">
                 <Button
                   size="lg"
-                  className="bg-accent hover:bg-accent/90 text-accent-foreground"
+                  variant="default"
                 >
                   <Link href="#">Apply for jobs</Link>
                 </Button>
