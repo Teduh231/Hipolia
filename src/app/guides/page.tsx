@@ -82,7 +82,7 @@ export default function GuidesPage() {
           ))}
         </div>
       </main>
-      <footer className="bg-background border-t">
+      <footer className="bg-primary text-primary-foreground border-t">
         <div className="container mx-auto px-4 py-12">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div className="col-span-1">
@@ -94,14 +94,14 @@ export default function GuidesPage() {
                   height={32}
                   className="h-8 w-8"
                 />
-                <span className="font-bold font-headline text-lg text-primary">
+                <span className="font-bold font-headline text-lg text-primary-foreground">
                   Hitopia
                 </span>
               </Link>
             </div>
             <div>
-              <h3 className="font-bold text-lg mb-4 text-primary">Indonesia</h3>
-              <address className="not-italic text-muted-foreground">
+              <h3 className="font-bold text-lg mb-4 text-primary-foreground">Indonesia</h3>
+              <address className="not-italic text-primary-foreground/80">
                 <p>Summarecon Bandung</p>
                 <p>Jl. Magna Timur No.106 Bandung 40296</p>
                 <p>business@hitopia.id</p>
@@ -109,21 +109,21 @@ export default function GuidesPage() {
               </address>
             </div>
             <div>
-              <h3 className="font-bold text-lg mb-4 text-primary">Our Services</h3>
+              <h3 className="font-bold text-lg mb-4 text-primary-foreground">Our Services</h3>
               <ul className="space-y-2">
-                <li><Link href="#" className="text-muted-foreground hover:text-primary">Apply for jobs</Link></li>
-                <li><Link href="#" className="text-muted-foreground hover:text-primary">Looking for candidates</Link></li>
+                <li><Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">Apply for jobs</Link></li>
+                <li><Link href="#" className="text-primary-foreground/80 hover:text-primary-foreground">Looking for candidates</Link></li>
               </ul>
             </div>
             <div>
-              <h3 className="font-bold text-lg mb-4 text-primary">Follow Us</h3>
+              <h3 className="font-bold text-lg mb-4 text-primary-foreground">Follow Us</h3>
               <ul className="space-y-2">
-                <li><Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary"><Linkedin size={16} /> LinkedIn</Link></li>
-                <li><Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-primary"><Instagram size={16} /> Instagram</Link></li>
+                <li><Link href="#" className="flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground"><Linkedin size={16} /> LinkedIn</Link></li>
+                <li><Link href="#" className="flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground"><Instagram size={16} /> Instagram</Link></li>
               </ul>
             </div>
           </div>
-          <div className="border-t pt-6 text-center text-sm text-muted-foreground">
+          <div className="border-t pt-6 text-center text-sm text-primary-foreground/60">
             <p>Copyright © {new Date().getFullYear()} HITOPIA. All Rights Reserved</p>
           </div>
         </div>
