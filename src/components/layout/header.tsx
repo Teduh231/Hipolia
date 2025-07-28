@@ -48,24 +48,18 @@ export function Header() {
           <NavigationMenu>
             <NavigationMenuList className="space-x-4">
               <NavigationMenuItem>
-                <Link href="/" passHref legacyBehavior>
-                  <NavigationMenuLink asChild>
-                    <a>Home</a>
-                  </NavigationMenuLink>
+                <Link href="/" passHref>
+                  <NavigationMenuLink>Home</NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
                <NavigationMenuItem>
-                <Link href="/#about" passHref legacyBehavior>
-                  <NavigationMenuLink asChild>
-                    <a>About</a>
-                  </NavigationMenuLink>
+                <Link href="/#about" passHref>
+                  <NavigationMenuLink>About</NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <Link href="/#services" passHref legacyBehavior>
-                  <NavigationMenuLink asChild>
-                    <a>Services</a>
-                  </NavigationMenuLink>
+                <Link href="/#services" passHref>
+                  <NavigationMenuLink>Services</NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
             </NavigationMenuList>
@@ -74,7 +68,7 @@ export function Header() {
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
           <div className="hidden md:flex">
-            <Button asChild variant={scrolled ? "secondary" : "glass"}>
+             <Button asChild variant={scrolled ? "secondary" : "glass"}>
               <Link href="#">Contact Us</Link>
             </Button>
           </div>
