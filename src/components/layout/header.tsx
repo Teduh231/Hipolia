@@ -41,10 +41,7 @@ export function Header() {
 
         <Button
           asChild
-          variant={'outline'}
-          className={
-            'border-white text-white hover:bg-white hover:text-primary'
-          }
+          variant={'default'}
         >
           <Link href="#">Contact Us</Link>
         </Button>
