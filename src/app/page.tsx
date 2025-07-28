@@ -37,13 +37,13 @@ const services = [
 
 const clients = [
     {
-        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/s-quantum-engine-logo_ucxroo.png',
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753701268/s-quantum-logo-removebg-preview_sojidp.png',
         alt: 'S-Quantum Engine Logo',
         width: 300,
         height: 100,
     },
     {
-        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753723738/agit-logo_kffp2o.png',
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753701345/agit-logo_iflggb.png',
         alt: 'Agit Logo',
         width: 200,
         height: 100,
@@ -53,6 +53,24 @@ const clients = [
       alt: 'Archipelago Logo',
       width: 200,
       height: 100,
+    },
+    {
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753701144/Logo-Hukumonline-300x152_l1gtwp.png',
+        alt: 'Hukumonline Logo',
+        width: 200,
+        height: 100,
+    },
+    {
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753700971/yo-2-removebg-preview_adelml.png',
+        alt: 'Client Logo 1',
+        width: 200,
+        height: 100,
+    },
+    {
+        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753700839/yo-1-removebg-preview_cqwjtm.png',
+        alt: 'Client Logo 2',
+        width: 200,
+        height: 100,
     },
 ]
 
@@ -139,7 +157,7 @@ export default function Home() {
               </div>
               <div className="relative h-80 md:h-96 rounded-lg overflow-hidden">
                 <Image
-                  src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753696528/random-_1_nutwxz.png"
+                  src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753702434/Gemini_Generated_Image_l22d7kl22d7kl22d_1_t9l1er.png"
                   alt="Team meeting in an office"
                   fill
                   className="object-cover"
