@@ -4,7 +4,7 @@ import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Info, Wifi, Clock, Briefcase, Settings2, FolderKanban, Linkedin, Instagram } from 'lucide-react';
+import { Wifi, Clock, Briefcase, Settings2, FolderKanban, Linkedin, Instagram } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   Carousel,
@@ -144,7 +144,6 @@ export default function Home() {
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <div className="flex items-center gap-2">
-                  <Info className="w-6 h-6 text-primary" />
                   <p className="text-sm font-semibold tracking-widest uppercase text-primary">
                     About Us
                   </p>
@@ -202,7 +201,7 @@ export default function Home() {
                     <CarouselContent>
                     {clients.map((client, index) => (
                         <CarouselItem key={index} className="flex justify-center items-center md:basis-1/3 lg:basis-1/3">
-                          <Card className="bg-black/20 backdrop-blur-md border-white/20 p-6 rounded-lg flex justify-center items-center h-40 w-60">
+                          <Card className="bg-white/20 backdrop-blur-md border-white/20 p-6 rounded-lg flex justify-center items-center h-40 w-60">
                             <Image src={client.src} alt={client.alt} width={client.width} height={client.height} className="object-contain" />
                           </Card>
                         </CarouselItem>
@@ -217,7 +216,7 @@ export default function Home() {
         
         <section id="services" className="relative text-primary-foreground py-16 md:py-24">
           <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753705740/Gemini_Generated_Image_xeb04uxeb04uxeb0_oj9epa.png"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753710582/Gemini_Generated_Image_f7y5fcf7y5fcf7y5_1_b3a8xp.png"
             alt="Services background"
             fill
             className="object-cover z-0"
