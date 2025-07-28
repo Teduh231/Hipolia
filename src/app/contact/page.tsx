@@ -23,25 +23,7 @@ const locations = [
     address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
     image: 'https://placehold.co/600x400',
     'data-ai-hint': 'modern office building',
-  },
-  {
-    name: 'North America - Branch Office',
-    address: '166 Geary Str STE 1500 #1368, San Francisco, CA 94108, United States',
-    image: 'https://placehold.co/600x400',
-    'data-ai-hint': 'san francisco street',
-  },
-  {
-    name: 'Jakarta - Branch Office',
-    address: '13 H. R. Rasuna Said Street, RT.7/RW.2, Kuningan, Setiabudi District, South Jakarta City 12950',
-    image: 'https://placehold.co/600x400',
-    'data-ai-hint': 'jakarta skyscraper',
-  },
-  {
-    name: 'Bali - Branch Office',
-    address: '88 Sunset Road, Seminyak, Kuta District, Badung Regency, Bali 80361',
-    image: 'https://placehold.co/600x400',
-    'data-ai-hint': 'bali office building',
-  },
+  }
 ];
 
 export default function ContactPage() {
