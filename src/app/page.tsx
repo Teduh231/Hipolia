@@ -115,7 +115,7 @@ export default function Home() {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="w-full sm:w-auto border-primary"
+                  className="w-full sm:w-auto"
                 >
                   <Link href="#">Looking for candidates</Link>
                 </Button>
@@ -193,14 +193,14 @@ export default function Home() {
               </p>
                 <Carousel
                     opts={{
-                    align: 'start',
+                    align: 'center',
                     loop: true,
                     }}
-                    className="w-full max-w-xs mx-auto"
+                    className="w-full"
                 >
                     <CarouselContent>
                     {clients.map((client, index) => (
-                        <CarouselItem key={index} className="flex justify-center items-center">
+                        <CarouselItem key={index} className="flex justify-center items-center md:basis-1/3 lg:basis-1/5">
                           <Card className="bg-white/10 backdrop-blur-md border-white/20 p-6 rounded-lg flex justify-center items-center h-40 w-60">
                             <Image src={client.src} alt={client.alt} width={client.width} height={client.height} className="object-contain" />
                           </Card>
