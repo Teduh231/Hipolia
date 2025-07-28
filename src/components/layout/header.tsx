@@ -36,7 +36,7 @@ export function Header() {
   return (
     <header
       className={cn(
-        'absolute top-0 z-50 w-full transition-colors duration-300 bg-transparent text-foreground'
+        'absolute top-0 z-50 w-full transition-colors duration-300 bg-transparent text-foreground mb-16'
       )}
     >
       <div className="container flex h-16 items-center">
