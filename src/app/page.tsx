@@ -1,104 +1,53 @@
 import { Header } from '@/components/layout/header';
-import { TravelForm } from '@/components/travel/travel-form';
-import { MapView } from '@/components/travel/map-view';
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
-import Image from 'next/image';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
+import { WhatsAppIcon } from '@/components/icons/whatsapp-icon';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-1">
-        <section className="relative h-[50vh] flex items-center justify-center text-center text-white">
-          <Image
-            src="https://placehold.co/1920x1080"
-            alt="Beautiful travel landscape"
-            fill={true}
-            style={{ objectFit: 'cover' }}
-            className="brightness-50"
-            data-ai-hint="travel landscape"
-            priority
-          />
-          <div className="relative z-10 p-4">
-            <h1 className="text-4xl md:text-6xl font-bold font-headline mb-4">
-              Discover Your Next Destination
-            </h1>
-            <p className="text-lg md:text-xl max-w-3xl mx-auto">
-              Hitopia's AI crafts personalized travel plans, turning your dream
-              vacation into reality.
-            </p>
-          </div>
-        </section>
-
-        <section id="ai-planner" className="py-16 md:py-24 container">
-          <TravelForm />
-        </section>
-
-        <section className="py-16 md:py-24 bg-secondary">
-          <div className="container">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold font-headline">
-                Why Choose Hitopia?
-              </h2>
-              <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">
-                We combine cutting-edge AI with expert travel knowledge to create
-                unforgettable journeys.
+      <main className="flex-1 flex flex-col">
+        <section className="flex-grow flex items-center container mx-auto px-4">
+          <div className="w-full">
+            <div className="max-w-4xl">
+              <h1 className="text-5xl md:text-7xl font-bold font-headline mb-6">
+                <span className="text-gray-800">Empowering</span>
+                <br />
+                <span className="text-[#968971]">Your Business</span>
+                <br />
+                <span className="text-[#968971]">With Top Talent</span>
+              </h1>
+              <p className="text-lg md:text-xl text-gray-700 max-w-2xl mb-8">
+                We're dedicated to empowering your business with the best talent
+                in the industry
               </p>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <Card>
-                <CardHeader>
-                  <CardTitle>Personalized by AI</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription>
-                    Our GenAI tool analyzes your desires to suggest
-                    destinations perfectly suited to you.
-                  </CardDescription>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle>Curated Guides</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription>
-                    Explore our expert-written guides for insider tips and
-                    unique experiences.
-                  </CardDescription>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader>
-                  <CardTitle>Visual Exploration</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription>
-                    Use our interactive map to visualize your next adventure and
-                    discover nearby attractions.
-                  </CardDescription>
-                </CardContent>
-              </Card>
+              <div className="flex flex-wrap gap-4 mb-16">
+                <Button size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+                  <Link href="#">Apply for jobs</Link>
+                </Button>
+                <Button size="lg" variant="secondary" className="bg-[#6B7F8C] hover:bg-[#5a6b76] text-white">
+                  <Link href="#">Looking for candidates</Link>
+                </Button>
+              </div>
+              <div>
+                <p className="text-muted-foreground">Operated By</p>
+              </div>
             </div>
           </div>
-        </section>
-
-        <section className="py-16 md:py-24 container">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline text-center mb-12">
-            Explore on the Map
-          </h2>
-          <MapView />
         </section>
       </main>
-      <footer className="py-6 text-center text-sm text-muted-foreground border-t bg-secondary">
-        © {new Date().getFullYear()} Hitopia. All rights reserved.
-      </footer>
+      <div className="fixed bottom-8 right-8">
+        <a
+          href="https://wa.me/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="bg-[#25D366] text-white rounded-full p-4 shadow-lg hover:bg-[#1EBE57] transition-colors"
+          aria-label="Chat on WhatsApp"
+        >
+          <WhatsAppIcon className="h-8 w-8" />
+        </a>
+      </div>
     </div>
   );
 }

@@ -11,24 +11,11 @@ export function Header() {
           <Mountain className="h-6 w-6 text-primary" />
           <span className="font-bold font-headline text-lg">Hitopia</span>
         </Link>
-        <nav className="hidden flex-1 items-center space-x-4 text-sm font-medium md:flex">
-           <Link
-              href="/guides"
-              className="text-muted-foreground transition-colors hover:text-primary"
-            >
-              Travel Guides
-            </Link>
-            <Link
-              href="/profile"
-              className="text-muted-foreground transition-colors hover:text-primary"
-            >
-              Profile
-            </Link>
-        </nav>
-        <div className="flex flex-1 items-center justify-end space-x-2">
-           <Button asChild>
-              <Link href="#">Contact Us</Link>
-            </Button>
+        <div className="flex-1" />
+        <div className="flex items-center justify-end space-x-2">
+          <Button asChild>
+            <Link href="#">Contact Us</Link>
+          </Button>
           <Sheet>
             <SheetTrigger asChild>
               <Button variant="outline" size="icon" className="md:hidden">
@@ -43,12 +30,6 @@ export function Header() {
                   <span className="font-bold font-headline text-lg">Hitopia</span>
                 </Link>
                 <Link
-                  href="/"
-                  className="text-lg font-medium transition-colors hover:text-primary"
-                >
-                  Destinations
-                </Link>
-                <Link
                   href="/guides"
                   className="text-lg font-medium transition-colors hover:text-primary"
                 >
@@ -60,7 +41,7 @@ export function Header() {
                 >
                   Profile
                 </Link>
-                 <Button asChild className="mt-4">
+                <Button asChild className="mt-4">
                   <Link href="#">Contact Us</Link>
                 </Button>
               </div>
