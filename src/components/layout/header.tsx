@@ -39,13 +39,22 @@ export function Header() {
           </span>
         </Link>
 
-        <Button
-          asChild
-          variant={'ghost'}
-          className="bg-transparent text-white hover:bg-white/10 hover:text-white"
-        >
-          <Link href="/contact">Contact Us</Link>
-        </Button>
+        <div className="flex items-center gap-4">
+          <Button
+            asChild
+            variant={'ghost'}
+            className="bg-transparent text-white hover:bg-white/10 hover:text-white"
+          >
+            <Link href="/">Home</Link>
+          </Button>
+          <Button
+            asChild
+            variant={'ghost'}
+            className="bg-transparent text-white hover:bg-white/10 hover:text-white"
+          >
+            <Link href="/contact">Contact Us</Link>
+          </Button>
+        </div>
       </div>
     </header>
   );
