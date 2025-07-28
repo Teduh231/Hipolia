@@ -277,7 +277,7 @@ export default function Home() {
                 {services.map((service, index) => (
                   <Card
                     key={index}
-                    className="bg-black/20 backdrop-blur-md border-white/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-white/20 hover:-translate-y-1"
+                    className="bg-white/10 backdrop-blur-md border-white/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-white/20 hover:-translate-y-1"
                   >
                     <CardHeader className="items-center justify-center mb-4 p-0">
                       {service.icon}
