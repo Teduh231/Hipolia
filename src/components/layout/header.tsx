@@ -20,7 +20,7 @@ export function Header() {
     <header
       className={'absolute top-0 z-50 w-full bg-transparent'}
     >
-      <div className="container flex h-16 items-center justify-between">
+      <div className="container flex h-16 items-center justify-between px-4 md:px-6">
         <Link
           href="/"
           className="flex items-center space-x-2"
