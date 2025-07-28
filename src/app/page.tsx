@@ -283,10 +283,10 @@ export default function Home() {
                       {service.icon}
                     </CardHeader>
                     <CardContent className="p-0">
-                      <CardTitle className="text-xl font-bold mb-2 text-white">
+                      <CardTitle className="text-xl font-bold mb-2 text-primary">
                         {service.title}
                       </CardTitle>
-                      <p className="text-primary-foreground/70 text-sm">
+                      <p className="text-foreground/80 text-sm">
                         {service.description}
                       </p>
                     </CardContent>
