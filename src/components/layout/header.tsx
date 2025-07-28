@@ -27,7 +27,7 @@ export function Header() {
           <span className="font-bold font-headline text-lg">Hitopia</span>
         </Link>
 
-        <div className="hidden md:flex flex-1 items-center justify-center">
+        <div className="hidden md:flex flex-1 items-center justify-start">
           <NavigationMenu>
             <NavigationMenuList className="space-x-4">
               <NavigationMenuItem>
