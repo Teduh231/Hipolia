@@ -201,7 +201,7 @@ export default function Home() {
                     <CarouselContent>
                     {clients.map((client, index) => (
                         <CarouselItem key={index} className="flex justify-center items-center md:basis-1/3 lg:basis-1/5">
-                          <Card className="bg-black/20 backdrop-blur-md border-white/20 p-6 rounded-lg flex justify-center items-center h-40 w-60">
+                          <Card className="bg-white/20 backdrop-blur-md border-white/20 p-6 rounded-lg flex justify-center items-center h-40 w-60">
                             <Image src={client.src} alt={client.alt} width={client.width} height={client.height} className="object-contain" />
                           </Card>
                         </CarouselItem>
