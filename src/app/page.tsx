@@ -264,8 +264,15 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="workflow" className="bg-background py-16 md:py-24">
-          <div className="container mx-auto px-4">
+        <section id="workflow" className="relative py-16 md:py-24">
+          <Image
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753707335/Gemini_Generated_Image_va6lwva6lwva6lwv_xj8x1m.png"
+            alt="Workflow background"
+            fill
+            className="object-cover z-0"
+          />
+          <div className="absolute inset-0 bg-background/80 z-0 backdrop-blur-sm"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <p className="text-sm font-semibold tracking-widest uppercase text-primary">
