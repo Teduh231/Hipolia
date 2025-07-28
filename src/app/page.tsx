@@ -87,7 +87,7 @@ export default function Home() {
                 </Button>
                 <Button
                   size="lg"
-                  variant="default"
+                  variant="outline"
                   className="w-full sm:w-auto"
                 >
                   <Link href="#">Looking for candidates</Link>
