@@ -1,4 +1,5 @@
 
+
 import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
@@ -47,7 +48,7 @@ const clients = [
         width: 200,
         height: 100,
     },
-    {
+  {
       src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753699149/archipelago-image-removebg-preview_feyg2d.png',
       alt: 'Archipelago Logo',
       width: 200,
@@ -219,7 +220,7 @@ export default function Home() {
                 {services.map((service, index) => (
                   <Card
                     key={index}
-                    className="bg-primary/60 border-secondary/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-black/40 hover:-translate-y-1"
+                    className="bg-white/10 backdrop-blur-md border-white/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-white/20 hover:-translate-y-1"
                   >
                     <CardHeader className="items-center justify-center mb-4 p-0">
                       {service.icon}
