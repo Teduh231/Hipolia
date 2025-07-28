@@ -16,14 +16,31 @@ import {
   NavigationMenuItem,
   NavigationMenuLink,
 } from '@/components/ui/navigation-menu';
-import React from 'react';
+import React, { useState, useEffect } from 'react';
+import { cn } from '@/lib/utils';
 
 export function Header() {
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const isScrolled = window.scrollY > 10;
+      if (isScrolled !== scrolled) {
+        setScrolled(isScrolled);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [scrolled]);
+
   return (
-    <header className="sticky top-0 z-50 w-full bg-transparent">
+    <header className={cn("sticky top-0 z-50 w-full transition-colors duration-300", scrolled ? "bg-primary text-primary-foreground" : "bg-transparent")}>
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-8 flex items-center space-x-2">
-          <Mountain className="h-6 w-6 text-primary" />
+          <Mountain className={cn("h-6 w-6", scrolled ? "text-primary-foreground" : "text-primary")} />
           <span className="font-bold font-headline text-lg">Hitopia</span>
         </Link>
 
@@ -57,7 +74,7 @@ export function Header() {
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
           <div className="hidden md:flex">
-            <Button asChild>
+            <Button asChild variant={scrolled ? "secondary" : "default"}>
               <Link href="#">Contact Us</Link>
             </Button>
           </div>
