@@ -176,7 +176,7 @@ export default function Home() {
             fill
             className="object-cover z-0"
           />
-          <div className="absolute inset-0 bg-primary/80 z-0"></div>
+          <div className="absolute inset-0 bg-background/80 z-0"></div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="max-w-4xl mx-auto text-center">
                <div className="flex items-center justify-center gap-2 mb-4">
@@ -185,10 +185,10 @@ export default function Home() {
                   Portfolios
                 </p>
               </div>
-              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-6 text-white">
+              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-6 text-primary">
                 Our Satisfied Clients
               </h2>
-              <p className="text-base text-primary-foreground/80 max-w-3xl mx-auto mb-12">
+              <p className="text-base text-foreground/80 max-w-3xl mx-auto mb-12">
                 In today's dynamic business landscape, success requires more than just hard work and ideas. That's why we partner with our clients, offering a holistic set of capabilities and extensive experience in advanced technologies.
               </p>
                 <Carousel
