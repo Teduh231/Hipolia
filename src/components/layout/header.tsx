@@ -29,15 +29,19 @@ export function Header() {
 
         <div className="hidden md:flex flex-1 items-center justify-center">
           <NavigationMenu>
-            <NavigationMenuList>
+            <NavigationMenuList className="space-x-4">
               <NavigationMenuItem>
                 <Link href="/" passHref legacyBehavior>
-                  <NavigationMenuLink>Home</NavigationMenuLink>
+                  <NavigationMenuLink asChild>
+                    <a>Home</a>
+                  </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/#about" passHref legacyBehavior>
-                  <NavigationMenuLink>About</NavigationMenuLink>
+                  <NavigationMenuLink asChild>
+                    <a>About</a>
+                  </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
             </NavigationMenuList>
