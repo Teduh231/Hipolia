@@ -128,7 +128,7 @@ export default function Home() {
               <Button
                 size="lg"
                 variant="outline"
-                className="w-full sm:w-auto bg-transparent border-white text-white hover:bg-white hover:text-primary"
+                className="w-full sm:w-auto bg-white/20 border-white/30 backdrop-blur-sm text-white hover:bg-white/30 hover:text-white"
               >
                 <Link href="https://api.whatsapp.com/send?phone=6282117906794">Looking for candidates</Link>
               </Button>
