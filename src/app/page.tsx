@@ -176,14 +176,21 @@ export default function Home() {
           </div>
         </section>
         
-        <section id="services" className="bg-primary text-primary-foreground py-16 md:py-24">
-          <div className="container mx-auto px-4">
+        <section id="services" className="relative text-primary-foreground py-16 md:py-24">
+          <Image
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753696881/Gemini_Generated_Image_ibgetlibgetlibge_ryuxeq.png"
+            alt="Services background"
+            fill
+            className="object-cover z-0"
+          />
+          <div className="absolute inset-0 bg-primary/80 z-0"></div>
+          <div className="container mx-auto px-4 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <p className="text-sm font-semibold tracking-widest uppercase text-secondary">
                   Our Services
                 </p>
-                <h2 className="text-3xl md:text-5xl font-bold font-headline">
+                <h2 className="text-3xl md:text-5xl font-bold font-headline text-white">
                   Services We Can Help You With!
                 </h2>
                 <p className="text-base text-primary-foreground/80">
@@ -199,7 +206,7 @@ export default function Home() {
                 {services.map((service, index) => (
                   <Card
                     key={index}
-                    className="bg-primary/60 border-secondary/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-primary/80 hover:-translate-y-1"
+                    className="bg-primary/60 border-secondary/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-black/40 hover:-translate-y-1"
                   >
                     <CardHeader className="items-center justify-center mb-4 p-0">
                       {service.icon}
