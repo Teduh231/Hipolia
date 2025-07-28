@@ -56,7 +56,7 @@ export default function Home() {
       <main className="flex-1 flex-col">
         <section
           id="home"
-          className="relative flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(100vh)]"
+          className="relative flex-grow flex items-center justify-center container mx-auto px-4 min-h-screen"
         >
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753694854/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
@@ -66,27 +66,29 @@ export default function Home() {
           />
           <div className="w-full z-10 text-center">
             <div className="max-w-4xl mx-auto">
-              <h1 className="text-5xl md:text-7xl font-bold font-headline mb-6">
+              <h1 className="text-4xl md:text-7xl font-bold font-headline mb-6">
                 <span className="text-foreground">Empowering</span>
                 <br />
                 <span className="text-primary">Your Business</span>
                 <br />
                 <span className="text-primary">With Top Talent</span>
               </h1>
-              <p className="text-lg md:text-xl text-foreground max-w-2xl mx-auto mb-8">
+              <p className="text-base md:text-xl text-foreground max-w-2xl mx-auto mb-8">
                 We're dedicated to empowering your business with the best talent
                 in the industry
               </p>
-              <div className="flex flex-wrap justify-center gap-4 mb-16">
+              <div className="flex flex-col sm:flex-row justify-center items-center gap-4 mb-16">
                 <Button
                   size="lg"
                   variant="default"
+                  className="w-full sm:w-auto"
                 >
                   <Link href="#">Apply for jobs</Link>
                 </Button>
                 <Button
                   size="lg"
                   variant="default"
+                  className="w-full sm:w-auto"
                 >
                   <Link href="#">Looking for candidates</Link>
                 </Button>
@@ -105,10 +107,10 @@ export default function Home() {
                     About Us
                   </p>
                 </div>
-                <h2 className="text-4xl md:text-5xl font-bold font-headline">
+                <h2 className="text-3xl md:text-5xl font-bold font-headline">
                   Premium on-demand staffing agency!
                 </h2>
-                <div className="text-lg text-muted-foreground space-y-6">
+                <div className="text-base text-muted-foreground space-y-6">
                   <p>
                     The journey towards a brighter future hinges on the
                     visionaries who pioneer, connect, innovate, and
@@ -128,7 +130,7 @@ export default function Home() {
                   </p>
                 </div>
               </div>
-              <div className="relative h-96 rounded-lg overflow-hidden">
+              <div className="relative h-80 md:h-96 rounded-lg overflow-hidden">
                 <Image
                   src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753696528/random-_1_nutwxz.png"
                   alt="Team meeting in an office"
@@ -149,10 +151,10 @@ export default function Home() {
                   Portfolios
                 </p>
               </div>
-              <h2 className="text-4xl md:text-5xl font-bold font-headline mb-6">
+              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-6">
                 Our Satisfied Clients
               </h2>
-              <p className="text-lg text-muted-foreground max-w-3xl mx-auto mb-12">
+              <p className="text-base text-muted-foreground max-w-3xl mx-auto mb-12">
                 In today's dynamic business landscape, success requires more than just hard work and ideas. That's why we partner with our clients, offering a holistic set of capabilities and extensive experience in advanced technologies.
               </p>
                 <Carousel
@@ -181,15 +183,15 @@ export default function Home() {
                 <p className="text-sm font-semibold tracking-widest uppercase text-secondary">
                   Our Services
                 </p>
-                <h2 className="text-4xl md:text-5xl font-bold font-headline">
+                <h2 className="text-3xl md:text-5xl font-bold font-headline">
                   Services We Can Help You With!
                 </h2>
-                <p className="text-lg text-primary-foreground/80">
+                <p className="text-base text-primary-foreground/80">
                   Our premier on-demand staffing agency offers customized
                   remote, contract, or permanent hiring services to find
                   exceptional talent anytime, anywhere!
                 </p>
-                <p className="text-lg text-primary-foreground/80">
+                <p className="text-base text-primary-foreground/80">
                   Contact us today to learn more about our managed services.
                 </p>
               </div>
@@ -206,7 +208,7 @@ export default function Home() {
                       <CardTitle className="text-xl font-bold mb-2 text-white">
                         {service.title}
                       </CardTitle>
-                      <p className="text-primary-foreground/70">
+                      <p className="text-primary-foreground/70 text-sm">
                         {service.description}
                       </p>
                     </CardContent>

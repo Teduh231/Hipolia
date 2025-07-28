@@ -13,10 +13,10 @@ export default function AboutPage() {
               About Us
             </p>
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold font-headline mb-6">
+          <h1 className="text-3xl md:text-5xl font-bold font-headline mb-6">
             Premium on-demand staffing agency!
           </h1>
-          <div className="text-lg text-muted-foreground space-y-6">
+          <div className="text-base md:text-lg text-muted-foreground space-y-6">
             <p>
               The journey towards a brighter future hinges on the visionaries
               who pioneer, connect, innovate, and revolutionize our world with

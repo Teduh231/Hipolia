@@ -42,10 +42,10 @@ export default function GuidesPage() {
       <Header />
       <main className="flex-1 container mx-auto p-4 md:p-8">
         <section className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold font-headline mb-4">
+          <h1 className="text-3xl md:text-5xl font-bold font-headline mb-4">
             Curated Travel Guides
           </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Insider tips and unique experiences from our travel experts to
             inspire your next journey.
           </p>
@@ -68,11 +68,11 @@ export default function GuidesPage() {
                 />
               </div>
               <CardHeader>
-                <CardTitle className="font-headline">{guide.title}</CardTitle>
-                <CardDescription>{guide.description}</CardDescription>
+                <CardTitle className="font-headline text-xl">{guide.title}</CardTitle>
+                <CardDescription className="text-sm">{guide.description}</CardDescription>
               </CardHeader>
               <CardFooter className="mt-auto">
-                <Button asChild variant="link" className="p-0 h-auto">
+                <Button asChild variant="link" className="p-0 h-auto text-sm">
                   <Link href="#">
                     Read Guide <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
