@@ -17,27 +17,14 @@ import {
   NavigationMenuLink,
   navigationMenuTriggerStyle,
 } from '@/components/ui/navigation-menu';
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { cn } from '@/lib/utils';
 
 export function Header() {
-  const [isScrolled, setIsScrolled] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   return (
     <header
       className={cn(
-        'fixed top-0 z-50 w-full transition-colors duration-300',
-        isScrolled
-          ? 'bg-primary text-primary-foreground'
-          : 'bg-transparent text-foreground'
+        'absolute top-0 z-50 w-full transition-colors duration-300 bg-transparent text-foreground'
       )}
     >
       <div className="container flex h-16 items-center">
@@ -45,18 +32,8 @@ export function Header() {
           href="/"
           className="mr-8 flex items-center space-x-2"
         >
-          <Mountain
-            className={cn(
-              'h-6 w-6',
-              isScrolled ? 'text-primary-foreground' : 'text-primary'
-            )}
-          />
-          <span
-            className={cn(
-              'font-bold font-headline text-lg',
-              isScrolled ? 'text-primary-foreground' : 'text-primary'
-            )}
-          >
+          <Mountain className="h-6 w-6 text-primary" />
+          <span className="font-bold font-headline text-lg text-primary">
             Hitopia
           </span>
         </Link>
@@ -67,9 +44,9 @@ export function Header() {
               <NavigationMenuItem>
                 <Link href="/" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(navigationMenuTriggerStyle(), isScrolled
-                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
-                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
+                    className={cn(
+                      navigationMenuTriggerStyle(),
+                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
                     )}
                   >
                     Home
@@ -79,9 +56,9 @@ export function Header() {
               <NavigationMenuItem>
                 <Link href="/#about" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(navigationMenuTriggerStyle(), isScrolled
-                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
-                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
+                    className={cn(
+                      navigationMenuTriggerStyle(),
+                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
                     )}
                   >
                     About
@@ -91,9 +68,9 @@ export function Header() {
               <NavigationMenuItem>
                 <Link href="/#portfolio" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(navigationMenuTriggerStyle(), isScrolled
-                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
-                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
+                    className={cn(
+                      navigationMenuTriggerStyle(),
+                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
                     )}
                   >
                     Portfolio
@@ -103,9 +80,9 @@ export function Header() {
               <NavigationMenuItem>
                 <Link href="/#services" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(navigationMenuTriggerStyle(), isScrolled
-                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
-                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
+                    className={cn(
+                      navigationMenuTriggerStyle(),
+                      'bg-transparent text-foreground hover:bg-accent/80 focus:bg-accent/80'
                     )}
                   >
                     Services
@@ -118,10 +95,7 @@ export function Header() {
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
           <div className="hidden md:flex">
-            <Button
-              asChild
-              variant={isScrolled ? 'secondary' : 'default'}
-            >
+            <Button asChild variant="default">
               <Link href="#">Contact Us</Link>
             </Button>
           </div>
