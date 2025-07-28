@@ -254,22 +254,22 @@ export default function Home() {
             fill
             className="object-cover z-0"
           />
-          <div className="absolute inset-0 bg-primary/80 z-0"></div>
+          <div className="absolute inset-0 bg-background/80 z-0"></div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
                 <p className="text-sm font-semibold tracking-widest uppercase text-secondary">
                   Our Services
                 </p>
-                <h2 className="text-3xl md:text-5xl font-bold font-headline text-white">
+                <h2 className="text-3xl md:text-5xl font-bold font-headline text-primary">
                   Services We Can Help You With!
                 </h2>
-                <p className="text-base text-primary-foreground/80">
+                <p className="text-base text-foreground/80">
                   Our premier on-demand staffing agency offers customized
                   remote, contract, or permanent hiring services to find
                   exceptional talent anytime, anywhere!
                 </p>
-                <p className="text-base text-primary-foreground/80">
+                <p className="text-base text-foreground/80">
                   Contact us today to learn more about our managed services.
                 </p>
               </div>
@@ -277,7 +277,7 @@ export default function Home() {
                 {services.map((service, index) => (
                   <Card
                     key={index}
-                    className="bg-white/10 backdrop-blur-md border-white/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-white/20 hover:-translate-y-1"
+                    className="bg-black/20 backdrop-blur-md border-white/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-white/20 hover:-translate-y-1"
                   >
                     <CardHeader className="items-center justify-center mb-4 p-0">
                       {service.icon}
