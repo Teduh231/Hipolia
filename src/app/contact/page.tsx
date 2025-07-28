@@ -21,7 +21,7 @@ const locations = [
   {
     name: 'Head Office',
     address: 'Summarecon Bandung, 106 Magna Timur Street, Bandung, 40295',
-    image: 'https://placehold.co/600x400',
+    image: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753351881/main_office_gits_sm9f7v.png',
     'data-ai-hint': 'modern office building',
   }
 ];
@@ -43,7 +43,7 @@ export default function ContactPage() {
           <div className="absolute inset-0 bg-black/60" />
           <div className="container mx-auto px-4 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-start">
-              <Card className="bg-card/80 backdrop-blur-sm border-white/20 p-6 md:p-8">
+              <Card className="bg-white/20 backdrop-blur-sm border-white/30 p-6 md:p-8">
                 <CardContent className="p-0 space-y-8">
                     <div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
@@ -113,7 +113,7 @@ export default function ContactPage() {
                 </div>
                 <div className="grid grid-cols-1 gap-6">
                   {locations.map((location) => (
-                    <Card key={location.name} className="bg-card/80 backdrop-blur-sm border-white/20 overflow-hidden">
+                    <Card key={location.name} className="bg-white/20 backdrop-blur-sm border-white/30 overflow-hidden">
                       <div className="relative h-24 w-full">
                         <Image
                           src={location.image}
@@ -126,8 +126,8 @@ export default function ContactPage() {
                         />
                       </div>
                       <CardContent className="p-4">
-                        <h3 className="font-bold mb-1">{location.name}</h3>
-                        <p className="text-sm text-muted-foreground">{location.address}</p>
+                        <h3 className="font-bold mb-1 text-white">{location.name}</h3>
+                        <p className="text-sm text-white/80">{location.address}</p>
                       </CardContent>
                     </Card>
                   ))}
