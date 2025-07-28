@@ -36,7 +36,8 @@ export function Header() {
   return (
     <header
       className={cn(
-        'absolute top-0 z-50 w-full transition-colors duration-300 bg-transparent text-foreground mb-16'
+        'fixed top-0 z-50 w-full transition-colors duration-300',
+        isScrolled ? 'bg-background/80 backdrop-blur-sm' : 'bg-transparent'
       )}
     >
       <div className="container flex h-16 items-center justify-between">
@@ -51,12 +52,25 @@ export function Header() {
             height={32}
             className="h-8 w-8"
           />
-          <span className="font-bold font-headline text-lg text-primary">
+          <span
+            className={cn(
+              'font-bold font-headline text-lg',
+              isScrolled ? 'text-primary' : 'text-white'
+            )}
+          >
             Hitopia
           </span>
         </Link>
 
-        <Button asChild variant="default">
+        <Button
+          asChild
+          variant={isScrolled ? 'default' : 'outline'}
+          className={
+            !isScrolled
+              ? 'border-white text-white hover:bg-white hover:text-primary'
+              : ''
+          }
+        >
           <Link href="#">Contact Us</Link>
         </Button>
       </div>

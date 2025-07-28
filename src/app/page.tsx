@@ -98,43 +98,40 @@ export default function Home() {
       <main className="flex-1 flex-col">
         <section
           id="home"
-          className="relative flex-grow flex items-center justify-center container mx-auto px-4 min-h-screen"
+          className="relative flex items-center justify-center w-full min-h-screen bg-cover bg-center"
+          style={{
+            backgroundImage:
+              "url('https://res.cloudinary.com/dxxtngqrt/image/upload/v1753694854/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png')",
+          }}
         >
-          <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753694854/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
-            alt="Office background"
-            fill
-            className="object-cover z-0 opacity-20"
-          />
-          <div className="w-full z-10 text-center">
-            <div className="max-w-4xl mx-auto">
-              <h1 className="text-4xl md:text-7xl font-bold font-headline mb-6">
-                <span className="text-foreground">Empowering</span>
-                <br />
-                <span className="text-primary">Your Business</span>
-                <br />
-                <span className="text-primary">With Top Talent</span>
-              </h1>
-              <p className="text-base md:text-xl text-foreground max-w-2xl mx-auto mb-8">
-                We're dedicated to empowering your business with the best talent
-                in the industry
-              </p>
-              <div className="flex flex-col sm:flex-row justify-center items-center gap-4 mb-16">
-                <Button
-                  size="lg"
-                  variant="default"
-                  className="w-full sm:w-auto"
-                >
-                  <Link href="#">Apply for jobs</Link>
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="w-full sm:w-auto"
-                >
-                  <Link href="#">Looking for candidates</Link>
-                </Button>
-              </div>
+          <div className="absolute inset-0 bg-black/50" />
+          <div className="relative z-10 text-center text-white p-4">
+            <h1 className="text-4xl md:text-7xl font-bold font-headline mb-6">
+              Empowering
+              <br />
+              Your Business
+              <br />
+              With Top Talent
+            </h1>
+            <p className="text-base md:text-xl max-w-2xl mx-auto mb-8">
+              We're dedicated to empowering your business with the best talent
+              in the industry
+            </p>
+            <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+              <Button
+                size="lg"
+                variant="default"
+                className="w-full sm:w-auto"
+              >
+                <Link href="#">Apply for jobs</Link>
+              </Button>
+              <Button
+                size="lg"
+                variant="outline"
+                className="w-full sm:w-auto bg-transparent border-white text-white hover:bg-white hover:text-primary"
+              >
+                <Link href="#">Looking for candidates</Link>
+              </Button>
             </div>
           </div>
         </section>
@@ -150,11 +147,9 @@ export default function Home() {
           <div className="container mx-auto px-4 relative z-10">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
-                <div className="flex items-center gap-2">
-                  <p className="text-sm font-semibold tracking-widest uppercase text-primary">
-                    About Us
-                  </p>
-                </div>
+                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
+                  About Us
+                </p>
                 <h2 className="text-3xl md:text-5xl font-bold font-headline text-primary">
                   Premium on-demand staffing agency!
                 </h2>
