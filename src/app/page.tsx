@@ -216,7 +216,7 @@ export default function Home() {
         
         <section id="services" className="relative text-primary-foreground py-16 md:py-24">
           <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753696881/Gemini_Generated_Image_ibgetlibgetlibge_ryuxeq.png"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753705740/Gemini_Generated_Image_xeb04uxeb04uxeb0_oj9epa.png"
             alt="Services background"
             fill
             className="object-cover z-0"
