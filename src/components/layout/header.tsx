@@ -74,7 +74,7 @@ export function Header() {
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
           <div className="hidden md:flex">
-            <Button asChild variant={scrolled ? "secondary" : "default"}>
+            <Button asChild variant={scrolled ? "secondary" : "glass"}>
               <Link href="#">Contact Us</Link>
             </Button>
           </div>
