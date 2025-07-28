@@ -278,7 +278,7 @@ export default function Home() {
             fill
             className="object-cover z-0"
           />
-          <div className="absolute inset-0 bg-background/80 z-0 backdrop-blur-sm"></div>
+          <div className="absolute inset-0 bg-background/80 z-0"></div>
           <div className="container mx-auto px-4 relative z-10">
             <div className="text-center mb-12">
               <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-2">
