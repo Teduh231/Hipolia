@@ -1,5 +1,4 @@
 import { Header } from '@/components/layout/header';
-import { Info } from 'lucide-react';
 
 export default function AboutPage() {
   return (
@@ -8,7 +7,6 @@ export default function AboutPage() {
       <main className="flex-1 container mx-auto px-4 py-16 md:py-24">
         <section className="max-w-4xl mx-auto text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <Info className="w-6 h-6 text-primary" />
             <p className="text-sm font-semibold tracking-widest uppercase text-primary">
               About Us
             </p>
@@ -18,21 +16,10 @@ export default function AboutPage() {
           </h1>
           <div className="text-base md:text-lg text-muted-foreground space-y-6">
             <p>
-              The journey towards a brighter future hinges on the visionaries
-              who pioneer, connect, innovate, and revolutionize our world with
-              technology. As committed and proactive partners, we are deeply
-
-              committed to our values and driven by the desire to catalyze
-              positive transformation for our clients, employees, and
-              communities.
-            </p>
-            <p>
-              A boundless array of possibilities lies ahead, and we are here to
-              stand shoulder-to-shoulder with you. Whether it's engineering
-              solutions that revolutionize your IT stack, amplify your
-              business, or empower your workforce, we are fully invested in
-              your success. Let us help you navigate the ever-evolving world
-              of IT staffing with confidence and agility.
+              As committed partners, we pioneer innovative technology solutions
+              to drive positive transformation for our clients. We're here to
+              help you revolutionize your IT, amplify your business, and
+              empower your workforce with confidence.
             </p>
           </div>
         </section>
