@@ -76,6 +76,43 @@ export default function Home() {
           </div>
         </section>
 
+        <section
+          id="about"
+          className="bg-background py-16 md:py-24"
+        >
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto text-center">
+              <div className="flex items-center justify-center gap-2 mb-4">
+                <Info className="w-6 h-6 text-primary" />
+                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
+                  About Us
+                </p>
+              </div>
+              <h2 className="text-4xl md:text-5xl font-bold font-headline mb-6">
+                Premium on-demand staffing agency!
+              </h2>
+              <div className="text-lg text-muted-foreground space-y-6">
+                <p>
+                  The journey towards a brighter future hinges on the visionaries
+                  who pioneer, connect, innovate, and revolutionize our world with
+                  technology. As committed and proactive partners, we are deeply
+                  committed to our values and driven by the desire to catalyze
+                  positive transformation for our clients, employees, and
+                  communities.
+                </p>
+                <p>
+                  A boundless array of possibilities lies ahead, and we are here to
+                  stand shoulder-to-shoulder with you. Whether it's engineering
+                  solutions that revolutionize your IT stack, amplify your
+                  business, or empower your workforce, we are fully invested in
+                  your success. Let us help you navigate the ever-evolving world
+                  of IT staffing with confidence and agility.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        
         <section id="services" className="bg-primary text-primary-foreground py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -114,43 +151,6 @@ export default function Home() {
                     </CardContent>
                   </Card>
                 ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section
-          id="about"
-          className="bg-background py-16 md:py-24"
-        >
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="flex items-center justify-center gap-2 mb-4">
-                <Info className="w-6 h-6 text-primary" />
-                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
-                  About Us
-                </p>
-              </div>
-              <h2 className="text-4xl md:text-5xl font-bold font-headline mb-6">
-                Premium on-demand staffing agency!
-              </h2>
-              <div className="text-lg text-muted-foreground space-y-6">
-                <p>
-                  The journey towards a brighter future hinges on the visionaries
-                  who pioneer, connect, innovate, and revolutionize our world with
-                  technology. As committed and proactive partners, we are deeply
-                  committed to our values and driven by the desire to catalyze
-                  positive transformation for our clients, employees, and
-                  communities.
-                </p>
-                <p>
-                  A boundless array of possibilities lies ahead, and we are here to
-                  stand shoulder-to-shoulder with you. Whether it's engineering
-                  solutions that revolutionize your IT stack, amplify your
-                  business, or empower your workforce, we are fully invested in
-                  your success. Let us help you navigate the ever-evolving world
-                  of IT staffing with confidence and agility.
-                </p>
               </div>
             </div>
           </div>

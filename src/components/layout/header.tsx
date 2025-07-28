@@ -38,16 +38,16 @@ export function Header() {
                 </Link>
               </NavigationMenuItem>
                <NavigationMenuItem>
-                <Link href="/#services" passHref legacyBehavior>
+                <Link href="/#about" passHref legacyBehavior>
                   <NavigationMenuLink asChild>
-                    <a>Services</a>
+                    <a>About</a>
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <Link href="/#about" passHref legacyBehavior>
+                <Link href="/#services" passHref legacyBehavior>
                   <NavigationMenuLink asChild>
-                    <a>About</a>
+                    <a>Services</a>
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
@@ -80,10 +80,10 @@ export function Header() {
                   <Link href="/">Home</Link>
                 </SheetClose>
                  <SheetClose asChild>
-                  <Link href="/#services">Services</Link>
+                  <Link href="/#about">About</Link>
                 </SheetClose>
                 <SheetClose asChild>
-                  <Link href="/#about">About</Link>
+                  <Link href="/#services">Services</Link>
                 </SheetClose>
                 <SheetClose asChild>
                   <Button asChild className="mt-4">
