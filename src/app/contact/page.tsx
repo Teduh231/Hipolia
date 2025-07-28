@@ -48,21 +48,21 @@ export default function ContactPage() {
                     <div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
                             <div className="flex items-center gap-3">
-                                <Mail className="w-6 h-6 text-primary" />
+                                <Mail className="w-6 h-6 text-accent" />
                                 <div>
-                                    <h3 className="font-bold">Email</h3>
-                                    <p className="text-sm text-muted-foreground">contact@hitopia.id</p>
+                                    <h3 className="font-bold text-white">Email</h3>
+                                    <p className="text-sm text-white/80">contact@hitopia.id</p>
                                 </div>
                             </div>
                             <div className="flex items-center gap-3">
-                                <Phone className="w-6 h-6 text-primary" />
+                                <Phone className="w-6 h-6 text-accent" />
                                 <div>
-                                    <h3 className="font-bold">Whatsapp</h3>
-                                    <p className="text-sm text-muted-foreground">+62 82117906794 (chat only)</p>
+                                    <h3 className="font-bold text-white">Whatsapp</h3>
+                                    <p className="text-sm text-white/80">+62 82117906794 (chat only)</p>
                                 </div>
                             </div>
                         </div>
-                        <p className="text-muted-foreground mb-8">
+                        <p className="text-white/80 mb-8">
                             Tell us what you need by filling out the form below, and our expert solutions team will get back to you within 1-24 working hours. We're excited to help turn your vision into reality!
                         </p>
                         <form className="space-y-6">
