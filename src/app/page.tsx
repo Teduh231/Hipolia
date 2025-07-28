@@ -4,7 +4,7 @@ import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Wifi, Clock, Briefcase, Settings2, FolderKanban, Linkedin, Instagram } from 'lucide-react';
+import { Wifi, Clock, Briefcase, Settings2, FolderKanban, Linkedin, Instagram, Info } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   Carousel,
@@ -361,5 +361,3 @@ export default function Home() {
     </div>
   );
 }
-
-    

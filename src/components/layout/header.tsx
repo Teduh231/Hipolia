@@ -43,7 +43,7 @@ export function Header() {
           asChild
           variant={'default'}
         >
-          <Link href="#">Contact Us</Link>
+          <Link href="/contact">Contact Us</Link>
         </Button>
       </div>
     </header>
