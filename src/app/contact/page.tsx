@@ -111,10 +111,10 @@ export default function ContactPage() {
                     Have an Idea or a Project in Mind? Let's Bring It to Life!
                   </h2>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 gap-6">
                   {locations.map((location) => (
                     <Card key={location.name} className="bg-card/80 backdrop-blur-sm border-white/20 overflow-hidden">
-                      <div className="relative h-32 w-full">
+                      <div className="relative h-24 w-full">
                         <Image
                           src={location.image}
                           alt={`Image of ${location.name}`}
