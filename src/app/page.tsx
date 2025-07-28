@@ -76,6 +76,39 @@ const clients = [
     },
 ]
 
+const workflowSteps = [
+  {
+    number: '01',
+    title: 'Consultation',
+    description: 'Discovering talent needs and rates for your project',
+  },
+  {
+    number: '02',
+    title: 'Assessment Expert',
+    description: 'Careful selection of project experts.',
+  },
+  {
+    number: '03',
+    title: 'Screening & Interview',
+    description: 'Finding best talent for the project',
+  },
+  {
+    number: '04',
+    title: 'Offering & Placement',
+    description: 'Developing fair contract for all parties.',
+  },
+  {
+    number: '05',
+    title: 'Project Kickoff',
+    description: 'Day-1 of the project.',
+  },
+  {
+    number: '06',
+    title: 'Monitoring',
+    description: 'Consistent talent monitoring.',
+  },
+];
+
 export default function Home() {
   return (
     <div className="relative flex flex-col min-h-screen bg-background text-foreground">
@@ -258,6 +291,45 @@ export default function Home() {
                       </p>
                     </CardContent>
                   </Card>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="workflow" className="bg-background py-16 md:py-24">
+          <div className="container mx-auto px-4">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="space-y-6">
+                <p className="text-sm font-semibold tracking-widest uppercase text-primary">
+                  OUR PROCESS
+                </p>
+                <h2 className="text-3xl md:text-5xl font-bold font-headline">
+                  We Follow These Flowless Process!
+                </h2>
+                <p className="text-base text-muted-foreground">
+                  We take great satisfaction in offering outstanding service and
+                  assisting our clients in reaching their objectives. Please
+                  contact our team if you have any inquiries or worries. We
+                  want your interaction with us to be as easy and pleasurable
+                  as possible.
+                </p>
+              </div>
+              <div className="space-y-8">
+                {workflowSteps.map(step => (
+                  <div key={step.number} className="flex items-start gap-4">
+                    <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-full border-2 border-primary text-primary font-bold text-xl">
+                      {step.number}
+                    </div>
+                    <div>
+                      <h3 className="text-xl font-bold font-headline">
+                        {step.title}
+                      </h3>
+                      <p className="text-muted-foreground">
+                        {step.description}
+                      </p>
+                    </div>
+                  </div>
                 ))}
               </div>
             </div>
