@@ -3,14 +3,41 @@ import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Info } from 'lucide-react';
+import { Info, Wifi, Clock, Briefcase, Settings2 } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+
+const services = [
+  {
+    icon: <Wifi className="w-8 h-8 text-secondary" />,
+    title: 'Remote Hiring',
+    description: 'Ideal for companies without geographic limitations.',
+  },
+  {
+    icon: <Clock className="w-8 h-8 text-secondary" />,
+    title: 'Contract Staffing',
+    description: 'Ideal for short-term or project-based staffing needs.',
+  },
+  {
+    icon: <Briefcase className="w-8 h-8 text-secondary" />,
+    title: 'Permanent Hiring',
+    description: 'Ideal for ongoing staffing needs with consistent workload.',
+  },
+  {
+    icon: <Settings2 className="w-8 h-8 text-secondary" />,
+    title: 'Managed Solution',
+    description: 'Ideal for specialized expertise or cost savings.',
+  },
+];
 
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <main className="flex-1 flex flex-col">
-        <section className="relative -mt-16 flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(100vh-4rem)]">
+        <section
+          id="home"
+          className="relative -mt-16 flex-grow flex items-center justify-center container mx-auto px-4 min-h-[calc(100vh-4rem)]"
+        >
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753688968/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
             alt="Office background"
@@ -48,6 +75,50 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <section id="services" className="bg-primary text-primary-foreground py-16 md:py-24">
+          <div className="container mx-auto px-4">
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div className="space-y-6">
+                <p className="text-sm font-semibold tracking-widest uppercase text-secondary">
+                  Our Services
+                </p>
+                <h2 className="text-4xl md:text-5xl font-bold font-headline">
+                  Services We Can Help You With!
+                </h2>
+                <p className="text-lg text-primary-foreground/80">
+                  Our premier on-demand staffing agency offers customized
+                  remote, contract, or permanent hiring services to find
+                  exceptional talent anytime, anywhere!
+                </p>
+                <p className="text-lg text-primary-foreground/80">
+                  Contact us today to learn more about our managed services.
+                </p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                {services.map((service, index) => (
+                  <Card
+                    key={index}
+                    className="bg-primary/60 border-secondary/20 text-center p-6 rounded-lg transition-all duration-300 hover:bg-primary/80 hover:-translate-y-1"
+                  >
+                    <CardHeader className="items-center justify-center mb-4 p-0">
+                      {service.icon}
+                    </CardHeader>
+                    <CardContent className="p-0">
+                      <CardTitle className="text-xl font-bold mb-2 text-white">
+                        {service.title}
+                      </CardTitle>
+                      <p className="text-primary-foreground/70">
+                        {service.description}
+                      </p>
+                    </CardContent>
+                  </Card>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section
           id="about"
           className="bg-background py-16 md:py-24"

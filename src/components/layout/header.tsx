@@ -37,6 +37,13 @@ export function Header() {
                   </NavigationMenuLink>
                 </Link>
               </NavigationMenuItem>
+               <NavigationMenuItem>
+                <Link href="/#services" passHref legacyBehavior>
+                  <NavigationMenuLink asChild>
+                    <a>Services</a>
+                  </NavigationMenuLink>
+                </Link>
+              </NavigationMenuItem>
               <NavigationMenuItem>
                 <Link href="/#about" passHref legacyBehavior>
                   <NavigationMenuLink asChild>
@@ -71,6 +78,9 @@ export function Header() {
                 </Link>
                 <SheetClose asChild>
                   <Link href="/">Home</Link>
+                </SheetClose>
+                 <SheetClose asChild>
+                  <Link href="/#services">Services</Link>
                 </SheetClose>
                 <SheetClose asChild>
                   <Link href="/#about">About</Link>
