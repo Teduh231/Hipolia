@@ -15,6 +15,7 @@ import {
   NavigationMenuList,
   NavigationMenuItem,
   NavigationMenuLink,
+  navigationMenuTriggerStyle,
 } from '@/components/ui/navigation-menu';
 import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
@@ -64,12 +65,11 @@ export function Header() {
           <NavigationMenu>
             <NavigationMenuList className="space-x-4">
               <NavigationMenuItem>
-                <Link href="/" passHref>
+                <Link href="/" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(
-                      isScrolled
-                        ? 'text-primary-foreground'
-                        : 'text-foreground'
+                    className={cn(navigationMenuTriggerStyle(), isScrolled
+                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
+                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
                     )}
                   >
                     Home
@@ -77,12 +77,11 @@ export function Header() {
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <Link href="/#about" passHref>
+                <Link href="/#about" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(
-                      isScrolled
-                        ? 'text-primary-foreground'
-                        : 'text-foreground'
+                    className={cn(navigationMenuTriggerStyle(), isScrolled
+                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
+                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
                     )}
                   >
                     About
@@ -90,12 +89,11 @@ export function Header() {
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <Link href="/#portfolio" passHref>
+                <Link href="/#portfolio" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(
-                      isScrolled
-                        ? 'text-primary-foreground'
-                        : 'text-foreground'
+                    className={cn(navigationMenuTriggerStyle(), isScrolled
+                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
+                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
                     )}
                   >
                     Portfolio
@@ -103,12 +101,11 @@ export function Header() {
                 </Link>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <Link href="/#services" passHref>
+                <Link href="/#services" legacyBehavior passHref>
                   <NavigationMenuLink
-                    className={cn(
-                      isScrolled
-                        ? 'text-primary-foreground'
-                        : 'text-foreground'
+                    className={cn(navigationMenuTriggerStyle(), isScrolled
+                        ? 'bg-transparent text-primary-foreground hover:bg-primary/80 focus:bg-primary/80'
+                        : 'bg-transparent text-foreground hover:bg-accent focus:bg-accent'
                     )}
                   >
                     Services
