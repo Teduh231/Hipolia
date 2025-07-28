@@ -171,7 +171,7 @@ export default function Home() {
 
         <section id="portfolio" className="relative text-primary-foreground py-16 md:py-24">
           <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753698746/Gemini_Generated_Image_8c0loy8c0loy8c0l_lkzmh8.png"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753414499/Gemini_Generated_Image_ef78yeef78yeef78_ppw9ph.png"
             alt="Portfolio background"
             fill
             className="object-cover z-0"
