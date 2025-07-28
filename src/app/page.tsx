@@ -154,21 +154,7 @@ export default function Home() {
                 </h2>
                 <div className="text-base text-muted-foreground space-y-6">
                   <p>
-                    The journey towards a brighter future hinges on the
-                    visionaries who pioneer, connect, innovate, and
-                    revolutionize our world with technology. As committed and
-                    proactive partners, we are deeply committed to our values
-                    and driven by the desire to catalyze positive
-                    transformation for our clients, employees, and communities.
-                  </p>
-                  <p>
-                    A boundless array of possibilities lies ahead, and we are
-                    here to stand shoulder-to-shoulder with you. Whether it's
-                    engineering solutions that revolutionize your IT stack,
-                    amplify your business, or empower your workforce, we are
-                    fully invested in your success. Let us help you navigate
-                    the ever-evolving world of IT staffing with confidence and
-                    agility.
+                    As committed partners, we pioneer innovative technology solutions to drive positive transformation for our clients. We're here to help you revolutionize your IT, amplify your business, and empower your workforce with confidence.
                   </p>
                 </div>
               </div>
