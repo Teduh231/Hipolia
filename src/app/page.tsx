@@ -1,7 +1,6 @@
 import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { WhatsAppIcon } from '@/components/icons/whatsapp-icon';
 import Image from 'next/image';
 
 export default function Home() {
@@ -51,17 +50,6 @@ export default function Home() {
           </div>
         </section>
       </main>
-      <div className="fixed bottom-8 right-8">
-        <a
-          href="https://wa.me/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="bg-[#25D366] text-white rounded-full p-4 shadow-lg hover:bg-[#1EBE57] transition-colors"
-          aria-label="Chat on WhatsApp"
-        >
-          <WhatsAppIcon className="h-8 w-8" />
-        </a>
-      </div>
     </div>
   );
 }
