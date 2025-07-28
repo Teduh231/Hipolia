@@ -56,24 +56,6 @@ const clients = [
       width: 200,
       height: 100,
     },
-    {
-        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753701144/Logo-Hukumonline-300x152_l1gtwp.png',
-        alt: 'Hukumonline Logo',
-        width: 200,
-        height: 100,
-    },
-    {
-        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753700971/yo-2-removebg-preview_adelml.png',
-        alt: 'Client Logo 1',
-        width: 200,
-        height: 100,
-    },
-    {
-        src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753700839/yo-1-removebg-preview_cqwjtm.png',
-        alt: 'Client Logo 2',
-        width: 200,
-        height: 100,
-    },
 ]
 
 const workflowSteps = [
@@ -233,7 +215,7 @@ export default function Home() {
                 >
                     <CarouselContent>
                     {clients.map((client, index) => (
-                        <CarouselItem key={index} className="flex justify-center items-center md:basis-1/3 lg:basis-1/5">
+                        <CarouselItem key={index} className="flex justify-center items-center md:basis-1/3 lg:basis-1/3">
                           <Card className="bg-black/20 backdrop-blur-md border-white/20 p-6 rounded-lg flex justify-center items-center h-40 w-60">
                             <Image src={client.src} alt={client.alt} width={client.width} height={client.height} className="object-contain" />
                           </Card>
