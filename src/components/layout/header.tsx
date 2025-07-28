@@ -2,7 +2,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Mountain, User, Menu } from 'lucide-react';
+import { Mountain, Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   Sheet,
@@ -29,31 +29,6 @@ export function Header() {
         </Link>
 
         <div className="hidden md:flex flex-1 items-center justify-center">
-          <NavigationMenu>
-            <NavigationMenuList>
-              <NavigationMenuItem>
-                <Link href="/about" legacyBehavior passHref>
-                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-                    About Us
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <Link href="/services" legacyBehavior passHref>
-                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-                    Services
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-              <NavigationMenuItem>
-                <Link href="/contact" legacyBehavior passHref>
-                  <NavigationMenuLink className={navigationMenuTriggerStyle()}>
-                    Contact
-                  </NavigationMenuLink>
-                </Link>
-              </NavigationMenuItem>
-            </NavigationMenuList>
-          </NavigationMenu>
         </div>
 
         <div className="flex items-center justify-end space-x-2 md:flex-1">
@@ -78,32 +53,10 @@ export function Header() {
                   </span>
                 </Link>
                 <SheetClose asChild>
-                  <Link
-                    href="/about"
-                    className="text-lg font-medium transition-colors hover:text-primary"
-                  >
-                    About Us
-                  </Link>
+                  <Button asChild className="mt-4">
+                    <Link href="#">Contact Us</Link>
+                  </Button>
                 </SheetClose>
-                <SheetClose asChild>
-                  <Link
-                    href="/services"
-                    className="text-lg font-medium transition-colors hover:text-primary"
-                  >
-                    Services
-                  </Link>
-                </SheetClose>
-                <SheetClose asChild>
-                  <Link
-                    href="/contact"
-                    className="text-lg font-medium transition-colors hover:text-primary"
-                  >
-                    Contact
-                  </Link>
-                </SheetClose>
-                <Button asChild className="mt-4">
-                  <Link href="#">Contact Us</Link>
-                </Button>
               </div>
             </SheetContent>
           </Sheet>
