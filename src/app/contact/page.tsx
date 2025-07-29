@@ -30,113 +30,111 @@ export default function ContactPage() {
   return (
     <div className="relative flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-1">
-        <section
-          className="relative flex items-center justify-center w-full pt-24 md:pt-32"
-        >
-          <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753759088/Gemini_Generated_Image_b9ulmdb9ulmdb9ul_fb01uf.png"
-            alt="Contact background"
-            fill
-            className="object-cover z-0"
-          />
-          <div className="absolute inset-0 bg-black/60" />
-          <div className="container mx-auto px-4 relative z-10">
-            <div className="grid md:grid-cols-2 gap-12 items-start">
-              <Card className="bg-white/20 backdrop-blur-sm border-white/30 p-6 md:p-8">
-                <CardContent className="p-0 space-y-8">
-                    <div>
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
-                            <div className="flex items-center gap-3">
-                                <Mail className="w-6 h-6 text-accent" />
-                                <div>
-                                    <h3 className="font-bold text-white">Email</h3>
-                                    <p className="text-sm text-white/80">contact@hitopia.id</p>
-                                </div>
-                            </div>
-                            <div className="flex items-center gap-3">
-                                <Phone className="w-6 h-6 text-accent" />
-                                <div>
-                                    <h3 className="font-bold text-white">Whatsapp</h3>
-                                    <p className="text-sm text-white/80">+62 82117906794 (chat only)</p>
-                                </div>
-                            </div>
-                        </div>
-                        <p className="text-white/80 mb-8">
-                            Tell us what you need by filling out the form below, and our expert solutions team will get back to you within 1-24 working hours. We're excited to help turn your vision into reality!
-                        </p>
-                        <form className="space-y-6">
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                                <Input placeholder="Full Name" />
-                                <Input type="email" placeholder="Email" />
-                            </div>
-                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                                <Input type="tel" placeholder="Phone Number" />
-                                <Input placeholder="Company" />
-                            </div>
-                            <Select>
-                                <SelectTrigger>
-                                <SelectValue placeholder="Select inquiry" />
-                                </SelectTrigger>
-                                <SelectContent>
-                                <SelectItem value="staffing">Staffing</SelectItem>
-                                <SelectItem value="consultation">Consultation</SelectItem>
-                                <SelectItem value="project">Project</SelectItem>
-                                <SelectItem value="other">Other</SelectItem>
-                                </SelectContent>
-                            </Select>
-                            <Select>
-                                <SelectTrigger>
-                                <SelectValue placeholder="Select budget" />
-                                </SelectTrigger>
-                                <SelectContent>
-                                <SelectItem value="<5k">{'< $5,000'}</SelectItem>
-                                <SelectItem value="5k-10k">$5,000 - $10,000</SelectItem>
-                                <SelectItem value="10k-50k">$10,000 - $50,000</SelectItem>
-                                <SelectItem value=">50k">{'> $50,000'}</SelectItem>
-                                </SelectContent>
-                            </Select>
-                            <Textarea placeholder="Message" rows={4} />
-                            <Button type="submit" size="lg" className="w-full">
-                                Send Message
-                            </Button>
-                        </form>
-                    </div>
-                </CardContent>
-              </Card>
-              <div className="space-y-8">
-                <div>
-                  <p className="text-sm font-semibold tracking-widest uppercase text-accent mb-2">CONTACT US</p>
-                  <h2 className="text-3xl md:text-5xl font-bold font-headline text-white">
-                    Have an Idea or a Project in Mind? Let's Bring It to Life!
-                  </h2>
-                </div>
-                <div className="grid grid-cols-1 gap-6">
-                  {locations.map((location) => (
-                    <Card key={location.name} className="bg-white/20 backdrop-blur-sm border-white/30 overflow-hidden">
-                      <div className="relative h-24 w-full">
-                        <Image
-                          src={location.image}
-                          alt={`Image of ${location.name}`}
-                          fill
-                          style={{ objectFit: 'cover' }}
-                          className="w-full h-full"
-                          data-ai-hint={location['data-ai-hint']}
-                          sizes="(max-width: 640px) 100vw, 50vw"
-                        />
+      <section
+        className="relative flex items-center justify-center w-full pt-24 md:pt-32 flex-1"
+      >
+        <Image
+          src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753759088/Gemini_Generated_Image_b9ulmdb9ulmdb9ul_fb01uf.png"
+          alt="Contact background"
+          fill
+          className="object-cover z-0"
+        />
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="container mx-auto px-4 relative z-10 py-12">
+          <div className="grid md:grid-cols-2 gap-12 items-start">
+            <Card className="bg-white/10 backdrop-blur-md border-white/20 p-6 md:p-8">
+              <CardContent className="p-0 space-y-8">
+                  <div>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                          <div className="flex items-center gap-3">
+                              <Mail className="w-6 h-6 text-accent" />
+                              <div>
+                                  <h3 className="font-bold text-white">Email</h3>
+                                  <p className="text-sm text-white/80">contact@hitopia.id</p>
+                              </div>
+                          </div>
+                          <div className="flex items-center gap-3">
+                              <Phone className="w-6 h-6 text-accent" />
+                              <div>
+                                  <h3 className="font-bold text-white">Whatsapp</h3>
+                                  <p className="text-sm text-white/80">+62 82117906794 (chat only)</p>
+                              </div>
+                          </div>
                       </div>
-                      <CardContent className="p-4">
-                        <h3 className="font-bold mb-1 text-white">{location.name}</h3>
-                        <p className="text-sm text-white/80">{location.address}</p>
-                      </CardContent>
-                    </Card>
-                  ))}
-                </div>
+                      <p className="text-white/80 mb-8">
+                          Tell us what you need by filling out the form below, and our expert solutions team will get back to you within 1-24 working hours. We're excited to help turn your vision into reality!
+                      </p>
+                      <form className="space-y-6">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                              <Input placeholder="Full Name" />
+                              <Input type="email" placeholder="Email" />
+                          </div>
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                              <Input type="tel" placeholder="Phone Number" />
+                              <Input placeholder="Company" />
+                          </div>
+                          <Select>
+                              <SelectTrigger>
+                              <SelectValue placeholder="Select inquiry" />
+                              </SelectTrigger>
+                              <SelectContent>
+                              <SelectItem value="staffing">Staffing</SelectItem>
+                              <SelectItem value="consultation">Consultation</SelectItem>
+                              <SelectItem value="project">Project</SelectItem>
+                              <SelectItem value="other">Other</SelectItem>
+                              </SelectContent>
+                          </Select>
+                          <Select>
+                              <SelectTrigger>
+                              <SelectValue placeholder="Select budget" />
+                              </SelectTrigger>
+                              <SelectContent>
+                              <SelectItem value="<5k">{'< $5,000'}</SelectItem>
+                              <SelectItem value="5k-10k">$5,000 - $10,000</SelectItem>
+                              <SelectItem value="10k-50k">$10,000 - $50,000</SelectItem>
+                              <SelectItem value=">50k">{'> $50,000'}</SelectItem>
+                              </SelectContent>
+                          </Select>
+                          <Textarea placeholder="Message" rows={4} />
+                          <Button type="submit" size="lg" className="w-full">
+                              Send Message
+                          </Button>
+                      </form>
+                  </div>
+              </CardContent>
+            </Card>
+            <div className="space-y-8">
+              <div>
+                <p className="text-sm font-semibold tracking-widest uppercase text-accent mb-2">CONTACT US</p>
+                <h2 className="text-3xl md:text-5xl font-bold font-headline text-white">
+                  Have an Idea or a Project in Mind? Let's Bring It to Life!
+                </h2>
+              </div>
+              <div className="grid grid-cols-1 gap-6">
+                {locations.map((location) => (
+                  <Card key={location.name} className="bg-white/10 backdrop-blur-md border-white/20 overflow-hidden">
+                    <div className="relative h-24 w-full">
+                      <Image
+                        src={location.image}
+                        alt={`Image of ${location.name}`}
+                        fill
+                        style={{ objectFit: 'cover' }}
+                        className="w-full h-full"
+                        data-ai-hint={location['data-ai-hint']}
+                        sizes="(max-width: 640px) 100vw, 50vw"
+                      />
+                    </div>
+                    <CardContent className="p-4">
+                      <h3 className="font-bold mb-1 text-white">{location.name}</h3>
+                      <p className="text-sm text-white/80">{location.address}</p>
+                    </CardContent>
+                  </Card>
+                ))}
               </div>
             </div>
           </div>
-        </section>
-      </main>
+        </div>
+      </section>
       <footer className="bg-primary text-primary-foreground border-t">
         <div className="container mx-auto px-4 py-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
