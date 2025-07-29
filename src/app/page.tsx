@@ -128,6 +128,7 @@ export default function Home() {
               <Button
                 size="lg"
                 className="w-full sm:w-auto"
+                variant="default"
               >
                 <Link href="https://api.whatsapp.com/send?phone=6282117906794">Looking for candidates</Link>
               </Button>
@@ -140,7 +141,7 @@ export default function Home() {
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753756252/Gemini_Generated_Image_t80best80best80b_zu8f3a.png"
             alt="About Us background"
             fill
-            className="object-cover z-0"
+            className="object-cover"
           />
           <div className="absolute inset-0 bg-background/80 z-0"></div>
           <div className="container mx-auto px-4 relative z-10">
