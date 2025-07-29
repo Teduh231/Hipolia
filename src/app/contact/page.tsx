@@ -31,7 +31,7 @@ export default function ContactPage() {
     <div className="relative flex flex-col min-h-screen bg-background text-foreground">
       <Header />
       <section
-        className="relative flex items-center justify-center w-full pt-24 md:pt-32"
+        className="relative flex flex-grow items-center justify-center w-full pt-24 md:pt-32"
       >
         <Image
           src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753759088/Gemini_Generated_Image_b9ulmdb9ulmdb9ul_fb01uf.png"
