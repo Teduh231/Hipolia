@@ -30,12 +30,12 @@ export default function ContactPage() {
   return (
     <div className="relative flex flex-col min-h-screen bg-background text-foreground">
       <Header />
-      <main className="flex-1 flex-col">
+      <main className="flex-1">
         <section
-          className="relative flex items-center justify-center w-full py-24 md:py-32"
+          className="relative flex items-center justify-center w-full pt-24 md:pt-32"
         >
           <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753707335/Gemini_Generated_Image_va6lwva6lwva6lwv_xj8x1m.png"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753759088/Gemini_Generated_Image_b9ulmdb9ulmdb9ul_fb01uf.png"
             alt="Contact background"
             fill
             className="object-cover z-0"
