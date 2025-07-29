@@ -1,5 +1,4 @@
 
-
 import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
@@ -99,11 +98,13 @@ export default function Home() {
         <section
           id="home"
           className="relative flex items-center justify-center w-full min-h-screen bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "url('https://res.cloudinary.com/dxxtngqrt/image/upload/v1753694854/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png')",
-          }}
         >
+          <Image
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753694854/Gemini_Generated_Image_n4ublvn4ublvn4ub_pqn6od.png"
+            alt="Hero background"
+            fill
+            className="object-cover"
+          />
           <div className="absolute inset-0 bg-black/50" />
           <div className="relative z-10 text-center text-white p-4">
             <h1 className="text-4xl md:text-7xl font-bold font-headline mb-6">
@@ -275,39 +276,41 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-background/80 z-0"></div>
           <div className="container mx-auto px-4 relative z-10 py-16 md:py-24">
-            <div className="text-center mb-12">
-              <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-2">
-                OUR PROCESS
-              </p>
-              <h2 className="text-3xl md:text-5xl font-bold font-headline mb-4">
-                We Follow These Flawless Process!
-              </h2>
-              <p className="text-base text-muted-foreground max-w-3xl mx-auto">
-                We take great satisfaction in offering outstanding service and
-                assisting our clients in reaching their objectives. Please
-                contact our team if you have any inquiries or worries. We
-                want your interaction with us to be as easy and pleasurable
-                as possible.
-              </p>
-            </div>
-            <div className="flex flex-col items-center gap-4">
-              {workflowSteps.map(step => (
-                <Card key={step.number} className="bg-card/80 w-full max-w-md text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-                  <CardHeader>
-                    <div className="mx-auto flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full border-2 border-primary text-primary font-bold text-2xl mb-4">
-                      {step.number}
-                    </div>
-                    <CardTitle className="text-xl font-bold font-headline">
-                      {step.title}
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">
-                      {step.description}
-                    </p>
-                  </CardContent>
-                </Card>
-              ))}
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+                <div className="flex flex-col items-center gap-4">
+                  {workflowSteps.map(step => (
+                    <Card key={step.number} className="bg-card/80 w-full max-w-md text-center transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                      <CardHeader>
+                        <div className="mx-auto flex-shrink-0 flex items-center justify-center w-16 h-16 rounded-full border-2 border-primary text-primary font-bold text-2xl mb-4">
+                          {step.number}
+                        </div>
+                        <CardTitle className="text-xl font-bold font-headline">
+                          {step.title}
+                        </CardTitle>
+                      </CardHeader>
+                      <CardContent>
+                        <p className="text-muted-foreground">
+                          {step.description}
+                        </p>
+                      </CardContent>
+                    </Card>
+                  ))}
+                </div>
+                <div className="text-left">
+                  <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-2">
+                    OUR PROCESS
+                  </p>
+                  <h2 className="text-3xl md:text-5xl font-bold font-headline mb-4">
+                    We Follow These Flawless Process!
+                  </h2>
+                  <p className="text-base text-muted-foreground max-w-3xl">
+                    We take great satisfaction in offering outstanding service and
+                    assisting our clients in reaching their objectives. Please
+                    contact our team if you have any inquiries or worries. We
+                    want your interaction with us to be as easy and pleasurable
+                    as possible.
+                  </p>
+                </div>
             </div>
           </div>
         </section>
@@ -361,3 +364,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
