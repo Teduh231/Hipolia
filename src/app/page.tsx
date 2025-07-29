@@ -138,7 +138,7 @@ export default function Home() {
 
         <section id="about" className="relative flex items-center justify-center text-primary-foreground min-h-screen">
           <Image
-            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753756252/Gemini_Generated_Image_t80best80best80b_zu8f3a.png"
+            src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753768774/Gemini_Generated_Image_t4khwdt4khwdt4kh_tcnux4.png"
             alt="About Us background"
             fill
             className="object-cover"
@@ -274,7 +274,7 @@ export default function Home() {
             className="object-cover z-0"
           />
           <div className="absolute inset-0 bg-background/80 z-0"></div>
-          <div className="container mx-auto px-4 relative z-10">
+          <div className="container mx-auto px-4 relative z-10 py-16 md:py-24">
             <div className="text-center mb-12">
               <p className="text-sm font-semibold tracking-widest uppercase text-primary mb-2">
                 OUR PROCESS
