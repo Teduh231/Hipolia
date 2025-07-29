@@ -138,7 +138,7 @@ export default function ContactPage() {
         </section>
       </main>
       <footer className="bg-primary text-primary-foreground border-t">
-        <div className="container mx-auto px-4 py-12">
+        <div className="container mx-auto px-4 py-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div className="col-span-1">
               <Link href="/" className="flex items-center space-x-2">
@@ -173,8 +173,8 @@ export default function ContactPage() {
             <div>
               <h3 className="font-bold text-lg mb-4 text-primary-foreground">Follow Us</h3>
               <ul className="space-y-2">
-                <li><Link href="#" className="flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground"><Linkedin size={16} /> LinkedIn</Link></li>
-                <li><Link href="#" className="flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground"><Instagram size={16} /> Instagram</Link></li>
+                <li><Link href="https://www.linkedin.com/company/hitopia-id/" className="flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground"><Linkedin size={16} /> LinkedIn</Link></li>
+                <li><Link href="https://www.instagram.com/hitopia.id/" className="flex items-center gap-2 text-primary-foreground/80 hover:text-primary-foreground"><Instagram size={16} /> Instagram</Link></li>
               </ul>
             </div>
           </div>

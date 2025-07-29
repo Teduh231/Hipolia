@@ -313,7 +313,7 @@ export default function Home() {
         </section>
       </main>
       <footer className="bg-primary text-primary-foreground border-t">
-        <div className="container mx-auto px-4 py-12">
+        <div className="container mx-auto px-4 py-8">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div className="col-span-1">
               <Link href="/" className="flex items-center space-x-2">
