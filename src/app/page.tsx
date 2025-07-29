@@ -279,7 +279,7 @@ export default function Home() {
             <div className="grid md:grid-cols-2 gap-12 items-center">
                 <div className="flex flex-col items-center gap-4">
                   {workflowSteps.map(step => (
-                    <Card key={step.number} className="bg-card/80 w-full max-w-md text-left transition-all duration-300 hover:shadow-xl hover:-translate-y-1 p-2">
+                    <Card key={step.number} className="bg-white/10 backdrop-blur-md border-white/20 w-full text-left transition-all duration-300 hover:shadow-xl hover:-translate-y-1 p-2">
                       <CardHeader className="flex flex-row items-center gap-4 p-2">
                         <div className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-full border-2 border-primary text-primary font-bold text-xl">
                           {step.number}
