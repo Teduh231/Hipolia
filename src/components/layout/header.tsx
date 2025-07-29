@@ -18,9 +18,9 @@ import Image from 'next/image';
 export function Header() {
   return (
     <header
-      className={'absolute top-0 z-50 w-full bg-transparent'}
+      className={'absolute top-0 z-50 w-full bg-transparent container mx-auto px-4'}
     >
-      <div className="container mx-auto flex h-16 items-center justify-between px-4">
+      <div className="flex h-16 items-center justify-between">
         <Link
           href="/"
           className="flex items-center space-x-2"
