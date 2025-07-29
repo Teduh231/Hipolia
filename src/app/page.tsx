@@ -136,7 +136,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="about" className="relative text-primary-foreground py-16 md:py-24">
+        <section id="about" className="relative flex items-center justify-center text-primary-foreground min-h-screen">
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753756252/Gemini_Generated_Image_t80best80best80b_zu8f3a.png"
             alt="About Us background"
@@ -171,7 +171,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="portfolio" className="relative text-primary-foreground py-16 md:py-24">
+        <section id="portfolio" className="relative flex items-center justify-center text-primary-foreground min-h-screen">
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753417553/Gemini_Generated_Image_8j7nx78j7nx78j7n_sgfda6.png"
             alt="Portfolio background"
@@ -216,7 +216,7 @@ export default function Home() {
           </div>
         </section>
         
-        <section id="services" className="relative text-primary-foreground py-16 md:py-24">
+        <section id="services" className="relative flex items-center justify-center text-primary-foreground min-h-screen">
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753705740/Gemini_Generated_Image_xeb04uxeb04uxeb0_oj9epa.png"
             alt="Services background"
@@ -266,7 +266,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="workflow" className="relative py-16 md:py-24">
+        <section id="workflow" className="relative flex items-center justify-center min-h-screen">
           <Image
             src="https://res.cloudinary.com/dxxtngqrt/image/upload/v1753707335/Gemini_Generated_Image_va6lwva6lwva6lwv_xj8x1m.png"
             alt="Workflow background"
