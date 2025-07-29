@@ -1,4 +1,6 @@
 
+'use client';
+
 import { Header } from '@/components/layout/header';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
@@ -12,6 +14,8 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from '@/components/ui/carousel';
+import Autoplay from 'embla-carousel-autoplay';
+import React from 'react';
 
 const services = [
   {
@@ -55,6 +59,24 @@ const clients = [
       width: 200,
       height: 100,
     },
+    {
+      src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753700839/yo-1-removebg-preview_cqwjtm.png',
+      alt: 'Prodia Logo',
+      width: 200,
+      height: 100
+    },
+    {
+      src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753700971/yo-2-removebg-preview_adelml.png',
+      alt: 'Bank BRI Logo',
+      width: 300,
+      height: 100
+    },
+    {
+      src: 'https://res.cloudinary.com/dxxtngqrt/image/upload/v1753701144/Logo-Hukumonline-300x152_l1gtwp.png',
+      alt: 'Hukum Online Logo',
+      width: 200,
+      height: 100
+    }
 ]
 
 const workflowSteps = [
@@ -91,6 +113,10 @@ const workflowSteps = [
 ];
 
 export default function Home() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true })
+  )
+
   return (
     <div className="relative flex flex-col min-h-screen bg-background text-foreground">
       <Header />
@@ -195,11 +221,14 @@ export default function Home() {
                 In today's dynamic business landscape, success requires more than just hard work and ideas. That's why we partner with our clients, offering a holistic set of capabilities and extensive experience in advanced technologies.
               </p>
                 <Carousel
+                    plugins={[plugin.current]}
                     opts={{
                     align: 'center',
                     loop: true,
                     }}
                     className="w-full"
+                    onMouseEnter={plugin.current.stop}
+                    onMouseLeave={plugin.current.reset}
                 >
                     <CarouselContent>
                     {clients.map((client, index) => (
